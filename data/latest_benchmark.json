@@ -1,0 +1,1883 @@
+[
+  {
+    "id": 1,
+    "source": "Wikipedia",
+    "query": "What is Dosa and where does it originate from?",
+    "reference": "Dosa is a thin, savoury South Indian crepe made from a naturally fermented batter of ground black gram (urad dal) and rice. It is believed to have originated in the town of Udupi in Karnataka.",
+    "relevant_doc_ids": [
+      "1921"
+    ],
+    "relevant_doc_similarities": [
+      0.2829
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1921",
+        "similarity": 0.2829,
+        "text": "A dosa (in Indian English) or thosai (in Malaysian English and Singapore English) is a thin, savoury crepe in South Indian cuisine made from a fermented batter of ground black gram and rice. Dosas are served hot, often with chutney and sambar."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "source": "Wikipedia",
+    "query": "What is Samosas and where does it originate from?",
+    "reference": "The samosa is a popular fried or baked pastry featuring a savoury filling, typically containing spiced potatoes, onions, peas, cheese, or meat. Although it is now a hallmark of South Asian cuisine, it originally stems from the Middle East and Central Asia. The name derives from the Middle Persian word 'sambosag', meaning triangular pastry. Historical records, such as 10th-century Arab cookery books, refer to early precursors like the 'sanbusak'.",
+    "relevant_doc_ids": [
+      "4327"
+    ],
+    "relevant_doc_similarities": [
+      0.3193
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4327",
+        "similarity": 0.3193,
+        "text": "A samosa () () is a fried Indian pastry with a savoury filling that mostly consists of vegetables like spiced potatoes, onions, and peas, but can include cheese such as paneer, meat or even fish. Its name originates from the Middle Persian word sambosag (سنبوسگ) (meaning 'triangular pastry'). It is made in different shapes, including triangular, cone, or crescent, depending on the region. Samosas are often accompanied by chutney, and have origins in medieval times or earlier. Sweet versions containing traditional Indian flavours or even chocolate are also made. Samosas are popular snacks in South Asia and within the Indian diaspora across the world."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "source": "Wikipedia",
+    "query": "What is Chicken Tikka Masala and where is it from?",
+    "reference": "Chicken tikka masala is a popular curry consisting of roasted, marinated chicken pieces (chicken tikka) served in a creamy, mildly spiced tomato sauce.",
+    "relevant_doc_ids": [
+      "1152"
+    ],
+    "relevant_doc_similarities": [
+      0.3555
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1152",
+        "similarity": 0.3555,
+        "text": "Chicken tikka masala is a curry consisting of roasted marinated chicken pieces (chicken tikka) in a creamy spiced sauce (masala). It is thought to have been created in Britain, possibly by Ali Ahmed Aslam in Glasgow. It is offered at restaurants around the world and is similar to butter chicken."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "source": "Wikipedia",
+    "query": "What is a biryani?",
+    "reference": "Biryani is a mixed rice dish from the Indian subcontinent, born in the Mughal royal kitchens. It combines rice, meat, onions, garlic, yoghurt, and aromatic spices, representing a cultural fusion of Persian pilaf and spicy Indian cooking.",
+    "relevant_doc_ids": [
+      "722"
+    ],
+    "relevant_doc_similarities": [
+      0.308
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "722",
+        "similarity": 0.308,
+        "text": "The historian of food Lizzie Collingham writes that the modern biryani developed in India (Hindustan) in the royal kitchens of the Mughal Empire, specifically during the rule of the emperor Akbar (1556–1605), and is a mix of the native spicy rice dishes of South Asia, Persian yoghurt-marinated meat, and the Persian pilau style of garnished rice.  Collingham writes that \"in the kitchens [of the Mughal court]... the delicately flavoured Persian pilau met the pungent and spicy rice dishes of Hindustan to create the classic Mughlai dish, biryani\"."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "source": "Wikipedia",
+    "query": "What is anglo-Indian food?",
+    "reference": "Anglo-Indian cuisine is a distinct culinary style that developed in the Indian subcontinent during British colonial rule between 1612 and 1947. It emerged as British officials interacted with their Indian cooks, resulting in a unique fusion of British palates and Indian cooking techniques.",
+    "relevant_doc_ids": [
+      "1519"
+    ],
+    "relevant_doc_similarities": [
+      0.4806
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1519",
+        "similarity": 0.4806,
+        "text": "Anglo-Indian cuisine developed during the period of British colonial rule in India, as British officials interacted with their Indian cooks.\nWell-known Anglo-Indian dishes include chutneys, salted beef tongue, kedgeree, ball curry, fish rissoles, and mulligatawny soup."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "source": "Wikibooks",
+    "query": "What is Pongal?",
+    "reference": "Pongal is a traditional boiled rice dish from Tamil Nadu, India, often prepared to mark the namesake Tamil harvest festival celebrated every January. The dish symbolises abundance and prosperity, as the name literally translates to 'boil over'. It is commonly prepared in two main varieties: Venn Pongal, a savoury version spiced with black pepper, ginger, cumin, and ghee; and Sakkarai Pongal, a sweet variation enriched with jaggery, cardamom, cashews, and raisins.",
+    "relevant_doc_ids": [
+      "3828"
+    ],
+    "relevant_doc_similarities": [
+      0.3998
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3828",
+        "similarity": 0.3998,
+        "text": "Pongal is a sweet dish traditionally made on Pongal, the Tamil harvest festival."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "source": "Wikipedia",
+    "query": "What is Garam Masala?",
+    "reference": "Garam masala is a ground spice blend used across Indian, Pakistani, Nepalese, Bangladeshi, and Caribbean cooking, either alone or combined with other seasonings. A typical blend includes cardamom, cinnamon, cumin, cloves, bay leaves, and peppercorns, though the exact combination varies by region and household.",
+    "relevant_doc_ids": [
+      "2132"
+    ],
+    "relevant_doc_similarities": [
+      0.3603
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2132",
+        "similarity": 0.3603,
+        "text": "Garam masala (Hindustani: garam masālā, lit. 'hot or warm spices') is a blend of ground spices originating from India. It is common in Indian, Pakistani, Nepalese, Bangladeshi,  and Caribbean cuisines. It is used alone or with other seasonings. The specific combination differs by region, but it regularly incorporates a blend of flavours like cardamom, cinnamon, cumin, cloves, bay leaves, star anise, and peppercorns. Garam masala is used in a wide range of dishes, including marinades, pickles, stews, and curries."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "source": "Wikibooks",
+    "query": "What is upma?",
+    "reference": "Upma, sometimes referred to as uppittu, is a popular and wholesome South Indian dish traditionally made from dry-roasted semolina (cream of wheat or rava). It functions as a thick, savoury porridge that is typically consumed for breakfast. The preparation is quick and requires very little oil or butter, making it a healthy staple.",
+    "relevant_doc_ids": [
+      "8343"
+    ],
+    "relevant_doc_similarities": [
+      0.2691
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8343",
+        "similarity": 0.2691,
+        "text": "Upma (Indian Semolina Porridge)CategoryIndian recipesDifficulty\n\n\nUpma is a popular South Indian dish made from semolina. Several variations of the dish exist including the use of different varieties of ground wheat, rice and even bread. A simple upma or uppittu takes just about 10 minutes to prepare. It uses very little oil/butter, making it one of the most popular, healthy and filling breakfasts in South India."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "source": "Wikibooks",
+    "query": "What is ghevar usually served with?",
+    "reference": "Ghevar is traditionally served with hot rabri, a thick sweetened milk.",
+    "relevant_doc_ids": [
+      "8354"
+    ],
+    "relevant_doc_similarities": [
+      0.2836
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8354",
+        "similarity": 0.2836,
+        "text": "A mould is not required to cook the ghevar; if the pot containing the ghee has a small enough diameter, it will act as the mold to shape the ghevar.\nUsually ghevar is served with piping hot rabri, a variety of very thick sweetened milk."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "source": "Around the world in 80 cuisines",
+    "query": "What is Nihari?",
+    "reference": "Nihari is the national dish of Pakistan, originating from the Muslim communities of the Indian subcontinent. Made from beef, lamb, mutton, or goat shank, it is stewed for several hours with spices like pepper, turmeric, coriander, ginger, fennel, cumin, cardamom, cloves, cinnamon, bay leaf, and nutmeg. The dish has a thin, rich texture from lamb fat without thickeners, and is typically simmered overnight and served with meat falling off the bone as a breakfast or brunch dish.",
+    "relevant_doc_ids": [
+      "9886"
+    ],
+    "relevant_doc_similarities": [
+      0.242
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9886",
+        "similarity": 0.242,
+        "text": "Nihari is often touted as the national dish of Pakistan, and is usually made with shank meat from beef, lamb, mutton or goat. The meat is stewed for several hours along with a strong symphony of spices, including pepper, turmeric, coriander seeds, ginger, fennel, cumin, cardamom, cloves, cinnamon, bay leaf and nutmeg, with only a little plain flour to thicken the mixture. I found the flavour a very unusual mix of strongly spiced/aromatic notes, with a richness from the lamb fat, but it was also strangely thin, given that it isn't thickened with cream, tomato or other vegetables, as with more familiar curries. The dish originated from the Muslim population of the Indian subcontinent, apparently first concocted centuries ago by a “hakeem”, a wise man or doctor of the time"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "source": "Around the world in 80 cuisines",
+    "query": "What is Kashmiri Pink Tea?",
+    "reference": "Kashmiri Pink Tea, widely known as Noon Chai or Sheer Chai, is a traditional beverage originating from the Kashmir Valley. Its defining characteristics are its distinct pink colour and savoury, salty taste.",
+    "relevant_doc_ids": [
+      "2640"
+    ],
+    "relevant_doc_similarities": [
+      0.3867
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2640",
+        "similarity": 0.3867,
+        "text": "Kashmiris are heavy tea drinkers. Kashmiris don't use the word \"Kashmiri Chai\". The word \"Noon\" in Kashmiri means salt. The most popular drink is a pinkish coloured salted tea called \"noon chai\". It is made with black tea, milk, salt and bicarbonate of soda. The particular colour of the tea is a result of its unique method of preparation and the addition of soda. The Kashmiri Hindus more commonly refer to this chai as \"Sheer Chai.\" The Kashmiri Muslims refer to it as \"Noon Chai\" or \"Namkeen Chai\", both meaning salty tea. Noon Chai or Sheer Chai is a common breakfast tea in Kashmiri households and is taken with breads like baqerkhani brought fresh from Qandur (Kashmiri : کاندر ) or bakers. It is one of the most basic and essential food items in a Kashmiri household"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "source": "Around the world in 80 cuisines",
+    "query": "What is the main fish used in Bengali cuisine?",
+    "reference": "While Bengali cuisine utilises a wide variety of freshwater fish, the Rohu carp (rui) is considered the most traditional and prominent staple. Freshwater fish is a distinctive feature of the region's gastronomy, heavily preferred over marine varieties.",
+    "relevant_doc_ids": [
+      "1555"
+    ],
+    "relevant_doc_similarities": [
+      0.2026
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1555",
+        "similarity": 0.2026,
+        "text": "Bangladeshi dishes exhibit strong aromatic flavours; and often include eggs, potatoes, tomatoes and aubergines. A variety of spices and herbs, along with mustard oil and ghee, is used in Bangladeshi cooking. The main breads are naan, porota, roti, bakarkhani and luchi. Dal is the second most important staple food which is served with rice/porota/luchi. Fish is a staple in Bangladeshi cuisine, especially freshwater fish, which is a distinctive feature of the country's gastronomy. Major fish dishes include ilish (hilsa), pabda (butterfish), rui (rohu), pangash (pangas catfish), chitol (clown knifefish), magur (walking catfish), bhetki (barramundi) and tilapia. Meat consumption includes beef, goat, chicken, duck, and koel"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "source": "Around the world in 80 cuisines",
+    "query": "What are Sri Lankan Hoppers?",
+    "reference": "Sri Lankan Hoppers are a traditional dish native to Sri Lanka, usually served for breakfast or lunch and often accompanied by Lunumiris, a fiery mix of red onions and spices. They are made from a fermented batter of rice flour, coconut milk, and a splash of palm toddy, which provides acidity and aids fermentation. Yeast is used when toddy is unavailable. The batter is left to rise before being cooked in a hemispherical wok-like pan.",
+    "relevant_doc_ids": [
+      "7389"
+    ],
+    "relevant_doc_similarities": [
+      0.3339
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "7389",
+        "similarity": 0.3339,
+        "text": "Hoppers (appa) are another food native to Sri Lanka, served mainly for breakfast or lunch and often accompanied by lunumiris, a fiery hot mix of red onions and spices. Hoppers are made from a fermented batter of rice flour, coconut milk and a dash of palm toddy, which provides acidity and organisms that promote fermentation. If toddy is not available, yeast is often used. The batter is left to rise, then cooked in a hemispherical wok-like pan. There are many types of hoppers including egg hoppers, milk hoppers, and sweeter varieties like vanduappa and paniappa.\n\nKoola'ya is a dish made of a variety of leftover curries, mixed together with rice and often served at temples, with chapati. Its also served in a ball form, or even mixed in a blender.\n\n\n\nSweets[edit | edit source]"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "source": "Around the world in 80 cuisines",
+    "query": "What is Chana Dal Halwa?",
+    "reference": "Chana Dal Halwa is a traditional, dense, and rich sweet dessert originating from the Indian subcontinent. It is primarily made by soaking and grinding split chickpeas (chana dal), which are then slowly and laboriously roasted in copious amounts of ghee to develop a deep, nutty flavour. Once the raw taste of the lentils is cooked out, it is simmered with milk, sugar, and aromatic spices such as cardamom until it reaches a thick, fudgy consistency. It is a celebratory dish often garnished with assorted nuts and prepared during festivals.",
+    "relevant_doc_ids": [
+      "3843"
+    ],
+    "relevant_doc_similarities": [
+      0.1754
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3843",
+        "similarity": 0.1754,
+        "text": "Traditionally, a panchratna dal mixture contains equal quantities of toor dal, urad dal, moong dal, chana dal and masoor dal. The dal mixture is first soaked in water to soften the lentils. This mixture is then pressure-cooked for 15 minutes till the dal is cooked. The cooked dal is then flavoured with butter, chilies, cumin, cloves, cardamom, ginger and garam masala.\nSome recipes substitute masoor dal for the moth dal, which is less commonly available in some regions than the other four dals."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "source": "Wikipedia",
+    "query": "What are the five spices in Panch Phoron?",
+    "reference": "Panch Phoron is a Bengali five-spice blend containing jeera (cumin), radhuni (wild celery seed), methi-dana (fenugreek seeds), saunph (fennel seeds), and kalonji (nigella seeds).",
+    "relevant_doc_ids": [
+      "7274"
+    ],
+    "relevant_doc_similarities": [
+      0.3711
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "7274",
+        "similarity": 0.3711,
+        "text": "Bengali Five-Spice Mix (Panch Puran)CategoryHerbs and spices\n\n\nPanch Puran (also called Panch Phoran, Panch Phoron, or Bengali Five-Spice Mix) is a spice mixture used in Indian cuisine. It is made of equal parts of five spices:\n\n\n\nfenugreek seed (methi)\nnigella seed (kalo jira)\nmustard seed (rai or shorshe)\nfennel seed (mouri)\ncumin seed (jeera)\n\n\nIn some variations, wild onion is used in place of cumin.  In other variations, radhuni seed is added to the mixture.\n\nThe name simply means \"five spices\" in Bengali.\n\nIn Bengali cuisine, the seeds are usually fried in oil (or ghee), which causes them to start crackling immediately. Vegetables (especially potatoes), dal, or fish are then added.  It is not used with meat."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "source": "Wikipedia",
+    "query": "What can Jains not eat?",
+    "reference": "Adherents of Jainism practice a highly strict form of lacto-vegetarianism driven by the principle of non-violence (ahimsa). Consequently, Jains strictly avoid all meat, fish, and eggs.",
+    "relevant_doc_ids": [
+      "1530"
+    ],
+    "relevant_doc_similarities": [
+      0.2611
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1530",
+        "similarity": 0.2611,
+        "text": "Jains follow a strict form of lacto-vegetarianism, known as Jain vegetarianism, which in addition to being completely lacto-vegetarian, also excludes all root vegetables such as carrots and potatoes because when the root is pulled up, organisms that live around the root also die.\nMuslims do not eat pork or pork products. They consume buffalo and beef products.\nIn certain North-Eastern regions, canines are part of culinary heritage. While only some communities eat dog meat, it is presently neither universal nor widely consumed. Nevertheless, it has been a constant source of stereotype and racial discrimination against people from the region."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "source": "Wikipedia",
+    "query": "What is a Kashmiri Wazwan?",
+    "reference": "A Kashmiri Wazwan is an elaborate multi-course traditional Kashmiri meal featuring slow-cooked meat dishes, most notably mutton, served alongside rice and garnishes. It is a communal banquet served at weddings and Eid celebrations, defined by its intricate preparation using yoghurt, oil, and spices such as turmeric, red chilli, cumin, ginger, and fennel.",
+    "relevant_doc_ids": [
+      "2645"
+    ],
+    "relevant_doc_similarities": [
+      0.2026
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2645",
+        "similarity": 0.2026,
+        "text": "The traditional Kashmiri wazwan, which comprises slow-cooked meat dishes is a wonderful pairing that enhances the spicy notes of whisky. The Loire Valley wine Sancerre goes well with Kashmiri goshtabeh. A ripe fruity red works well with the full bodied roghan josh. A recommended wine to try with is Montepulciano."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "source": "Wikipedia",
+    "query": "When was tea introduced to India?",
+    "reference": "While tea plants grew wild in the Assam region since antiquity, tea was historically viewed by Indians primarily as an herbal medicine rather than a recreational beverage.",
+    "relevant_doc_ids": [
+      "3299"
+    ],
+    "relevant_doc_similarities": [
+      0.4511
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3299",
+        "similarity": 0.4511,
+        "text": "The word for tea in most Indian languages is \"chai\" derived from the Chinese word cha. Tea however became a popular beverage introduced to India by the British. Tea plants have grown wild in the Assam region since antiquity, but historically, Indians viewed tea as an herbal medicine rather than as a recreational beverage."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "source": "Wikipedia",
+    "query": "What does Kacchi Biryani mean?",
+    "reference": "Kacchi Biryani means 'raw' biryani in Hindi/Urdu, referring to its cooking method where raw marinated meat is layered under parboiled rice and cooked together.",
+    "relevant_doc_ids": [
+      "729"
+    ],
+    "relevant_doc_similarities": [
+      0.3198
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "729",
+        "similarity": 0.3198,
+        "text": "Biryani can be cooked using one of two techniques, pakki (\"cooked\") and kacchi (\"raw\"). In a pakki biryani, the ingredients are cooked separately (at least in part) and then arranged in layers. The different layers can be individually coloured and flavoured with a brightly-coloured spice such as turmeric or saffron. In a kacchi biryani, layers are arranged in a pot which is then sealed and cooked slowly (Dum cooking) for the food to steam in its own liquid."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "source": "Wikipedia",
+    "query": "What is Haleem?",
+    "reference": "Haleem is a thick stew or soup popular throughout the Middle East, Central Asia, and the Indian subcontinent. It is typically made with meat (often lamb or beef), grains like wheat, barley, or sometimes rice to thicken it, and various lentils. Its defining characteristic is the long cooking time — often hours over low heat — reducing the ingredients to a thick, homogenous paste.",
+    "relevant_doc_ids": [
+      "9878"
+    ],
+    "relevant_doc_similarities": [
+      0.2204
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9878",
+        "similarity": 0.2204,
+        "text": "Haleem is a thick stew or soup that is enjoyed widely throughout the Middle East, Central Asia and the Indian subcontinent. It is always made with meat (often lamb or beef), a grain such as wheat, barley or sometimes rice to thicken it, and some variety of lentils. The main constant in this recipe is the time taken to cook it, which can be hours over a low heat, reducing it to a thick, homogenous paste. I made mine with beef chunks, mixed lentils (yellow, black, brown, green) and barley, stewed along with garlic, ginger, saffron, fenugreek, coriander, cumin, chaat masala, turmeric, chilli and garam masala, and garnished it with fried onions, coriander and lime"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "source": "Wikibooks",
+    "query": "What is a Tawa?",
+    "reference": "A Tawa (also spelled tava) is a fundamental cooking utensil in South Asian cuisine. It is a large, flat, or slightly concave metal disc, traditionally made of cast iron, aluminium, or steel.",
+    "relevant_doc_ids": [
+      "4247"
+    ],
+    "relevant_doc_similarities": [
+      0.1552
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4247",
+        "similarity": 0.1552,
+        "text": "Many variations of flatbreads and roti are found in many cultures across the globe, from the Indian subcontinent to Africa to Oceania to the Malay Peninsula to the Americas. The roti is a traditional flatbread from the Indian subcontinent. It is normally eaten with cooked vegetables or curries; it can be used as a carrier for them. It is made most often from wheat flour, cooked on a flat or slightly concave iron griddle called a tawa. Traditionally, rotis have also been made from the flour of millet, maize, jowar, bajra, and even rice. Tandoori roti is cooked by sticking the flattened dough to the inside wall of a tandoor oven, where it bakes quickly at a high temperature"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "source": "Wikibooks",
+    "query": "What is Tadka?",
+    "reference": "Tadka, also known as tempering or chaunk, is a foundational cooking technique used across the Indian subcontinent to extract and amplify the flavours of spices. The process involves rapidly roasting whole or ground spices—such as mustard seeds, cumin, and curry leaves—in very hot cooking oil or clarified butter (ghee).",
+    "relevant_doc_ids": [
+      "8915"
+    ],
+    "relevant_doc_similarities": [
+      0.2624
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8915",
+        "similarity": 0.2624,
+        "text": "Tempering may also refer to the chaunk or tadka, a process used in a number of Indian dishes such as Tadka Dhal. This process refers to deliberately browning whole spices in very hot oil, which is then used to either fry ingredients for the dish or to garnish the dish immediately before serving. The process of tempering roasts the spices, liberates essential oils, and enhances the aromatic quality of the dish."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "source": "Wikibooks",
+    "query": "Is Ghee the same as clarified butter?",
+    "reference": "Ghee is a highly specific form of clarified butter that is deeply embedded in Indian culinary traditions.",
+    "relevant_doc_ids": [
+      "7801"
+    ],
+    "relevant_doc_similarities": [
+      0.3897
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "7801",
+        "similarity": 0.3897,
+        "text": "Clarified ButterCategoryFats and oils\n\n\nClarified butter, also called ghee, is made by purifying (or clarifying) butter to remove the milk solids and water.[1] Typically, this is done by heating the butter to force the separation of the pure butterfat from the other components."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "source": "Wikibooks",
+    "query": "What is Jaggery?",
+    "reference": "Jaggery, also called gur, is an unrefined sugar widely used across South and Southeast Asia, particularly in India, Pakistan, Bangladesh, and Sri Lanka. It is used in both sweet and savoury dishes and ranges from light tan to dark brown, with palm jaggery being darker due to its mineral and flavour concentration. It is produced by boiling sap from plants like sugarcane or palm trees into a concentrated crystalline form that is then shaped into blocks or cones.",
+    "relevant_doc_ids": [
+      "8055"
+    ],
+    "relevant_doc_similarities": [
+      0.2609
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8055",
+        "similarity": 0.2609,
+        "text": "The sugar is made by boiling sap—either from sugarcane or various palm trees[1][2][5][6]—in open kettles until concentrated and crystallizing.[7][8][4][9] It is then transferred to molds and left to harden before unmolding.[4] No molasses is washed from the sugar.[3]\n\nThe color of jaggery can be anywhere from a light tan to a dark brown,[1][5][9] with palm jaggery tending towards the dark end of the spectrum.[5] The crystals tend to be coarse and the product crumbly.[2][10] Because it is unrefined, jaggery contains concentrated flavor compounds and minerals, which gives it a rich flavor.[5][6][8] The exact flavor depends on the source of the sap.[5] When made from palm sap, the sugar is often called gur to differentiate it from the sugar cane product.[6][10]"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "source": "Wikipedia",
+    "query": "I'm looking for a light savory breakfast—is Dosa a good option, and where is it from?",
+    "reference": "Dosa is an excellent option for a light, savoury breakfast. It is a thin, crisp crepe originating from South India, made from a naturally fermented batter of rice and de-husked black lentils (urad dal). Because the batter undergoes fermentation, dosas are easily digestible and rich in carbohydrates, protein, and bioavailable vitamins B and C. Often cooked with minimal oil on a hot griddle, it provides a fulfilling start to the day. It is traditionally served hot alongside coconut chutney and a vegetable lentil stew known as sambar, making it both nutritious and flavourful.",
+    "relevant_doc_ids": [
+      "1921"
+    ],
+    "relevant_doc_similarities": [
+      0.1693
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1921",
+        "similarity": 0.1693,
+        "text": "A dosa (in Indian English) or thosai (in Malaysian English and Singapore English) is a thin, savoury crepe in South Indian cuisine made from a fermented batter of ground black gram and rice. Dosas are served hot, often with chutney and sambar."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "source": "Wikipedia",
+    "query": "Do Samosas actually have South Asian roots, or did they come from somewhere else originally?",
+    "reference": "While samosas are unequivocally an iconic hallmark of modern South Asian cuisine, their historical roots actually trace back to the Middle East and Central Asia. The modern term derives from the Middle Persian word 'sambosag', meaning triangular pastry. Historical evidence points to baked, meat-filled precursors consumed in the Abbasid era and recorded in 10th-century Arab cookery books under names like 'sanbusak'. Migrating merchants eventually introduced the concept to the Indian subcontinent during medieval times, where it was extensively adapted—shifting from a baked item to a deep-fried pastry generously stuffed with regional spices and native vegetables.",
+    "relevant_doc_ids": [
+      "4327"
+    ],
+    "relevant_doc_similarities": [
+      0.2224
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4327",
+        "similarity": 0.2224,
+        "text": "A samosa () () is a fried Indian pastry with a savoury filling that mostly consists of vegetables like spiced potatoes, onions, and peas, but can include cheese such as paneer, meat or even fish. Its name originates from the Middle Persian word sambosag (سنبوسگ) (meaning 'triangular pastry'). It is made in different shapes, including triangular, cone, or crescent, depending on the region. Samosas are often accompanied by chutney, and have origins in medieval times or earlier. Sweet versions containing traditional Indian flavours or even chocolate are also made. Samosas are popular snacks in South Asia and within the Indian diaspora across the world."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "source": "Wikipedia",
+    "query": "Is Vindaloo a traditional Indian dish, and what gives it that sharp flavor?",
+    "reference": "Yes, Vindaloo is a traditional Indian dish known for its fiery, spicy flavours, heavily shaped by Portuguese influence in Goa. Its name derives from the Portuguese dish 'vinha d'alhos', originally featuring pork. While pork remains the traditional meat, restaurant versions are also made with chicken, beef, lamb, prawns, or vegetables. The sharp flavour comes from the combination of garlic, vinegar, and Kashmiri chillies.",
+    "relevant_doc_ids": [
+      "5147"
+    ],
+    "relevant_doc_similarities": [
+      0.2556
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "5147",
+        "similarity": 0.2556,
+        "text": "The Portuguese founded their State of India in 1501; Goa became its capital in 1530.  \nA standard element of Goan cuisine derived from the Portuguese carne de vinha d'alhos (\"meat in garlic wine\"), vindalho or vindaloo is a dish of pork marinated in vinegar and garlic. This was adapted by the local Goan cooks with the substitution of palm vinegar for the wine, and the addition of spices."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "source": "Wikipedia",
+    "query": "I read that Chicken Tikka Masala might be British—is that true?",
+    "reference": "Yes, Chicken Tikka Masala is widely considered British, with its origins traced to Glasgow, Scotland. It gained popularity through its fusion of British and Indian culinary elements — combining Indian tandoor-roasted chicken with a creamy, mildly spiced tomato sauce developed to suit British palates.",
+    "relevant_doc_ids": [
+      "8623"
+    ],
+    "relevant_doc_similarities": [
+      0.3128
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8623",
+        "similarity": 0.3128,
+        "text": "Chicken Tikka Masala CategoryChicken recipesServings4Time1 hourDifficulty\n\n\nChicken tikka masala is a dish based on chunks of Indian-style roasted chicken (Chicken Tikka) cooked in a tomato curry sauce, originating in India. There is no standard recipe for chicken tikka masala; a survey found that, of 48 different recipes, the only common ingredient was chicken.[1] The sauce usually includes tomato and either cream or coconut cream and various spices."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "source": "Wikipedia",
+    "query": "How did a Persian pilaf turn into the modern-day Biryani we see today?",
+    "reference": "The evolution from Persian pilaf to modern-day Biryani occurred in the royal kitchens of the Mughal Empire. The Mughals brought Persian cooking traditions, including pilau and the technique of marinating meat in yoghurt, which merged with the spicy rice dishes of Hindustan. This fusion produced a versatile, richly flavoured dish that has since spread across South Asia and beyond.",
+    "relevant_doc_ids": [
+      "722"
+    ],
+    "relevant_doc_similarities": [
+      0.2703
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "722",
+        "similarity": 0.2703,
+        "text": "The historian of food Lizzie Collingham writes that the modern biryani developed in India (Hindustan) in the royal kitchens of the Mughal Empire, specifically during the rule of the emperor Akbar (1556–1605), and is a mix of the native spicy rice dishes of South Asia, Persian yoghurt-marinated meat, and the Persian pilau style of garnished rice.  Collingham writes that \"in the kitchens [of the Mughal court]... the delicately flavoured Persian pilau met the pungent and spicy rice dishes of Hindustan to create the classic Mughlai dish, biryani\"."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "source": "Wikibooks",
+    "query": "I heard about Pongal—is it a dessert or a main course, and where does it come from?",
+    "reference": "Pongal is a versatile, boiled rice dish originating from Tamil Nadu, India, and it can be served as either a savoury main course or a sweet dessert depending on the preparation.",
+    "relevant_doc_ids": [
+      "3828"
+    ],
+    "relevant_doc_similarities": [
+      0.41
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3828",
+        "similarity": 0.41,
+        "text": "Pongal is a sweet dish traditionally made on Pongal, the Tamil harvest festival."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "source": "Around the world in 80 cuisines",
+    "query": "Where did Butter Chicken come from, and what's the secret to that rich texture?",
+    "reference": "Butter Chicken, or Murgh Makhani, originated in Delhi, India, during the 1950s. It was created by Kundan Lal Gujral and Kundan Lal Jaggi, Punjabi Hindu refugees who founded the Moti Mahal restaurant, as a way to repurpose leftover tandoori chicken. The secret to its famously rich and creamy texture lies in its 'makhan' (butter) gravy. The sauce is meticulously crafted by simmering a tomato base with generous amounts of butter, cream, and a blend of mild spices. The chicken is also marinated overnight in yoghurt before being roasted, further ensuring a tender and luxurious mouthfeel.",
+    "relevant_doc_ids": [
+      "994"
+    ],
+    "relevant_doc_similarities": [
+      0.4043
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "994",
+        "similarity": 0.4043,
+        "text": "The curry was allegedly developed at the Moti Mahal restaurant in the Daryaganj neighbourhood of Old Delhi in the 1950s, after the Partition of India by Kundan Lal Jaggi and Kundan Lal Gujral, who were both Punjabi Hindu refugees from Peshawar, in the North-West Frontier Province of British India. The curry was made \"by chance\" by mixing leftover tandoori chicken in a tomato sauce, rich in butter (makhan)."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "source": "Around the world in 80 cuisines",
+    "query": "What makes a Chapli Kebab different and where is it from?",
+    "reference": "The Chapli Kebab originates from Peshawar in the Khyber Pakhtunkhwa province of Pakistan, making it a cornerstone of Pashtun cuisine. It differs significantly from typical cylindrical kebabs due to its flat, round, patty-like shape, which is said to resemble a 'chappal' or sandal. Furthermore, it is prepared using raw, marinated minced beef or mutton, rather than pre-cooked meat. The patty is uniquely flavoured with crushed pomegranate seeds, giving it a subtle tang, alongside green chillies, tomatoes, and coriander. It is traditionally fried in animal fat, yielding a crispy exterior and tender centre.",
+    "relevant_doc_ids": [
+      "1103"
+    ],
+    "relevant_doc_similarities": [
+      0.275
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1103",
+        "similarity": 0.275,
+        "text": "Chapli kabab is a Pashtun-style minced kebab made from ground beef, mutton or chicken with various spices in the shape of a patty. The chapli kabab originated from the city of Peshawar in Khyber Pakhtunkhwa province, Pakistan and is today found across South Asia. \nChapli kabab is served in kebab shops in Pakistan, Afghanistan and India. Such eateries have rapidly expanded in other cities as well. Today, the chapli kebab is featured on the menu of Afghan, Indian and Pakistani restaurants across the world. Chapli kababs can be served and eaten hot with naan or as a bun kebab."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "source": "Around the world in 80 cuisines",
+    "query": "I've heard Hyderabadi Biryani is the 'king'—what makes it so special?",
+    "reference": "Hyderabadi Biryani is celebrated as a royal dish because of its origins in the kitchens of the Nizam of Hyderabad, perfectly blending Mughal and local Telugu culinary traditions. What makes it particularly special is the demanding 'Kacchi' (raw) cooking method. Unlike other biryanis where meat and rice are cooked separately, Hyderabadi Kacchi dum biryani requires raw, yoghurt-marinated goat meat to be layered at the bottom of a pot, covered with parboiled basmati rice. The pot is then sealed with dough and slow-cooked over coals. This delicate technique steams the rice and tenderises the meat simultaneously, ensuring profound flavour integration.",
+    "relevant_doc_ids": [
+      "2309"
+    ],
+    "relevant_doc_similarities": [
+      0.3115
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2309",
+        "similarity": 0.3115,
+        "text": "Hyderabadi biryani (also known as Hyderabadi dum biryani) is a style of biryani originating from Hyderabad, India made with basmati rice and meat (mostly goat meat). Originating in the kitchens of the Nizam of Hyderabad, it combines elements of Hyderabadi and Mughlai cuisines. Hyderabad biryani is a key dish in Hyderabadi cuisine and it is so famous that the dish is considered synonymous with the city of Hyderabad."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "source": "Wikipedia",
+    "query": "Does the word 'curry' have a specific meaning, or is it a Western invention?",
+    "reference": "The word 'curry' originated from the Dravidian languages of South India, specifically the Tamil word 'kari', which historically referred to a spiced sauce or a relish for rice.",
+    "relevant_doc_ids": [
+      "1676"
+    ],
+    "relevant_doc_similarities": [
+      0.3086
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1676",
+        "similarity": 0.3086,
+        "text": "In the West, the word \"curry\" is a broad reference to many different Indian or derivative dishes prepared with different combinations of spices. The English word \"curry\" is derived from the Tamil word kaṟi meaning 'sauce' or 'relish for rice'."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "source": "Around the world in 80 cuisines",
+    "query": "What are the most popular Pakistani rice dishes and what goes into them?",
+    "reference": "Rice is a staple in Pakistani cuisine, with Basmati being the preferred variety. The most popular rice dishes revolve around varying levels of spice and meat integration. 'Biryani' is a highly celebrated, elaborately spiced dish featuring layered rice cooked alongside hearty portions of beef, lamb, or chicken. 'Pulao' (or Pilaf) is a milder, aromatic alternative where rice is cooked directly in a seasoned meat or bone broth, often with chickpeas or peas. For everyday comfort, plain boiled rice ('chawal') is frequently served alongside lentil stews ('dal'), while 'Zarda' offers a sweet variation coloured yellow and studded with nuts.",
+    "relevant_doc_ids": [
+      "3796"
+    ],
+    "relevant_doc_similarities": [
+      0.2286
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3796",
+        "similarity": 0.2286,
+        "text": "Pakistani rice dishes are popular across the country, and based on Pakistan's role major producer, consumer, and exporter rice, with Basmati being the most commonly used variety. Rice is often served alongside or mixed with other dishes.\nOne of the simplest and most common meals in Pakistani cuisine is plain cooked rice (chawal) paired with dal (lentils). Khichdi is a comforting dish made by cooking rice and dal together, while Karhi chawal consists of plain rice served with karhi, a yogurt-based curry. Biryani, a beloved dish, is prepared with beef, lamb, chicken, fish or shrimp offering a rich and flavorful rice experience."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "source": "Around the world in 80 cuisines",
+    "query": "I've heard Chilli Chicken is unique—how does it compare to regular fried chicken?",
+    "reference": "Chilli Chicken is a hallmark of Indo-Chinese fusion cuisine, originating from Hakka Chinese immigrants in Kolkata, and is vastly different from Western-style fried chicken. While regular fried chicken focuses on a heavy, dry, and crispy breadcrumb or flour coating, Chilli Chicken features bite-sized pieces of chicken that are lightly battered and fried before being vigorously tossed in a fiery, savoury sauce. This vibrant glaze is a blend of dark soy sauce, vinegar, garlic, ginger, and generous amounts of fresh green chillies. The result is a sticky, heavily spiced, and tangy dish that perfectly marries Chinese cooking techniques with Indian flavour profiles.",
+    "relevant_doc_ids": [
+      "1174"
+    ],
+    "relevant_doc_similarities": [
+      0.2842
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1174",
+        "similarity": 0.2842,
+        "text": "Chilli chicken comes in several variations with differences in spices and seasoning, as well as its \"sauce\" and \"dry\" variants with differences in their quantity of sauce or gravy. The South Asian contributions of this dish are in the spices used, while the Cantonese contributions include the sweet and savoury flavours along with the Chinese cooking techniques used in its preparation.\nNumerous recipes exist for the dish of the same name depending on the restaurateur, including: \n\nGreen chilli chicken.\nTangrai chilli chicken.\nChinese chilli chicken.\nBengal chilli chicken."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "source": "Around the world in 80 cuisines",
+    "query": "I saw a video of street vendors chopping up roti in Sri Lanka—what is that called?",
+    "reference": "The dish you observed is called 'Kottu' (or Kottu Roti), a wildly popular and iconic street food originating from Sri Lanka. The name literally translates to 'chopped roti' in Tamil.",
+    "relevant_doc_ids": [
+      "2696"
+    ],
+    "relevant_doc_similarities": [
+      0.2672
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2696",
+        "similarity": 0.2672,
+        "text": "Kottu roti (Tamil: கொத்து ரொட்டி; Sinhala: කොත්තු රොටි), alternatively spelled kothu roti, is a Sri Lankan Tamil dish consisting of chopped roti, a meat curry dish of choice (such as beef, mutton, seafood, chicken) along with scrambled egg, onions, and chillies. A variation of the dish is found in the south Indian states of Tamil Nadu and Kerala, known as kothu parotta (Tamil: கொத்து பரோட்டா; Malayalam: കൊത്തു പൊറോട്ട), which is made using parotta instead of roti. Kottu roti can also be found internationally in restaurants in regions containing Sri Lankan diaspora populations."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "source": "Wikipedia",
+    "query": "I'm trying to cook more legumes—what ingredients do I need for Chana Masala?",
+    "reference": "To prepare an authentic Chana Masala, a highly popular North Indian legume stew, your primary structural ingredient will be whole white chickpeas (chana). The dish relies on a robust, spiced tomato gravy. You will need a base of finely chopped onions, ginger, garlic, and fresh green chilli peppers. For the sauce, chopped or pureed tomatoes are essential. The dish is defined by its spice blend, which typically requires turmeric, coriander powder, cumin, garam masala, and crucially, 'amchoor' (dried green mango powder) to provide its signature tangy bite. It is usually garnished with fresh cilantro and lemon wedges.",
+    "relevant_doc_ids": [
+      "1102"
+    ],
+    "relevant_doc_similarities": [
+      0.2949
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1102",
+        "similarity": 0.2949,
+        "text": "Along with chickpeas, the ingredients of chana masala typically include a base of onions, garlic, ginger, and chili peppers; chopped tomatoes to form the tomato sauce; and herbs and spices, such as amchoor, coriander, cumin, garam masala, and turmeric.\nTo prepare chana masala, raw chickpeas are soaked overnight in water. They are then drained, rinsed, and cooked with onions, tomatoes, and spices.\nIt is sometimes garnished with cilantro and lemon or lime wedges.\n\n\n== References =="
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "source": "Around the world in 80 cuisines",
+    "query": "Is Curd Rice just plain yogurt and rice, or is there more to it?",
+    "reference": "While Curd Rice fundamentally consists of plain, unsweetened yoghurt (curd) mixed with soft-cooked white rice, an authentic South Indian preparation involves much more than just combining the two.",
+    "relevant_doc_ids": [
+      "1572"
+    ],
+    "relevant_doc_similarities": [
+      0.2137
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1572",
+        "similarity": 0.2137,
+        "text": "Alternatively, it can be prepared by mashing cooked plain rice (mostly leftovers) with some salt, curd and (a little milk to lessen the sourness) garnishing it with fried urad dal, mustard seeds, green chilli and chopped coriander. Also, adding a few chopped onions in bigger slices will help the curd rice from fermenting too quickly.\nIn some areas, curd rice is served in a unique style where steamed rice is mixed with mild curd, salted and then tempered with mustard seeds, curry leaves, dry chillies and black gram. Garnishing varies with region, and ranges from grated carrots, pomegranate seeds, raisins, green and purple grapes, fried cashews to grated raw mango and boondi. It can be served tepid or chilled. Additional options include a pinch of powdered and roasted asafoetida."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "source": "Wikibooks",
+    "query": "What are the main differences between things like Naan, Roti, and Paratha?",
+    "reference": "Naan, Roti, and Paratha are foundational flatbreads in South Asian cuisine, distinct in their ingredients, preparation, and cooking methods. Roti (or chapati) is the simplest; it is an everyday, unleavened bread made from whole-wheat flour (atta) and cooked on a flat iron griddle (tawa). Naan, conversely, is a leavened bread made with white flour and yeast (or baking powder), baked at high heat inside a traditional clay tandoor oven, resulting in a soft, puffy, and charred texture. Paratha is made from the same whole-wheat dough as roti but is layered and folded with ghee or oil before pan-frying, creating a rich, flaky pastry-like flatbread.",
+    "relevant_doc_ids": [
+      "2383"
+    ],
+    "relevant_doc_similarities": [
+      0.2084
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2383",
+        "similarity": 0.2084,
+        "text": "Luchi – deep-fried flatbread from Bengal similar to Puri but made with maida flour instead of atta.\nManda roti (Rumali roti): Traditional Indian flatbread which thin like handkerchief and cooked on upturned pot. It was known as Mandaka in ancient India.\nMakki ki roti – made with corn flour\nNaan – oven-baked leavened flatbread\nKeema naan – naan stuffed with minced meat\nButter naan - naan topped with nigella seeds and greased with butter\nPapadum – thin, crisp disc-shaped Indian food typically based on a seasoned dough made from black gram (urad flour), fried or cooked with dry heat\nParatha – layered or stuffed flatbread from North India - traditionally made from whole wheat flour by baking with oil on a hot surface.\nAloo paratha\nGobhi paratha\nLaccha paratha"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "source": "Wikipedia",
+    "query": "What are the most common types of chutney I'd find in a traditional Indian home?",
+    "reference": "Chutneys are essential, highly regional condiments in a traditional Indian home, designed to provide a burst of flavour to accompany staples like rice or bread. The most common varieties fall into two categories: fresh and preserved. Fresh chutneys, which must be consumed quickly, include vibrant Mint-Coriander chutney, heavily favoured in North India, and Coconut chutney, an absolute staple of South Indian breakfasts. Preserved chutneys, which have a longer shelf life, frequently feature sweet and sour Tamarind chutney and various forms of Mango chutney. Tomato chutney is also universally popular and consumed across all regions of the subcontinent.",
+    "relevant_doc_ids": [
+      "1188"
+    ],
+    "relevant_doc_similarities": [
+      0.266
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1188",
+        "similarity": 0.266,
+        "text": "The flavourings for fresh chutneys are freshly ground each day, and include spices such as chili and ginger as well as herbs like coriander and mint. The body of the chutney may consist of fruits or vegetables, with regional variations. Coconut chutney is the most used in South India; herb and coconut is liked in Western India, as is garlic chutney; while unripe mango chutney is preferred in North India. Chutneys made only with herbs are used in both Western and North India. Tomato chutney is consumed in all parts of India. In Kashmir, chutneys variously use sour cherries, pumpkins, radishes, or walnuts."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "source": "Wikibooks",
+    "query": "How do you go from a dry bag of lentils to a proper South Asian Dal?",
+    "reference": "Transforming dry lentils into a proper South Asian Dal involves two primary steps: boiling and tempering. First, the dry lentils (such as toor, moong, or masoor dal) are rinsed and boiled in water, often with a pinch of turmeric and salt, until they break down into a soft, thick soup. The critical second step that defines a South Asian dal is the 'tadka' or tempering. Whole spices—such as cumin seeds, mustard seeds, dried red chillies, and garlic—are briefly roasted in very hot oil or ghee to release their essential oils. This sizzling, aromatic mixture is then poured directly into the boiled lentils.",
+    "relevant_doc_ids": [
+      "3843"
+    ],
+    "relevant_doc_similarities": [
+      0.2217
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3843",
+        "similarity": 0.2217,
+        "text": "Traditionally, a panchratna dal mixture contains equal quantities of toor dal, urad dal, moong dal, chana dal and masoor dal. The dal mixture is first soaked in water to soften the lentils. This mixture is then pressure-cooked for 15 minutes till the dal is cooked. The cooked dal is then flavoured with butter, chilies, cumin, cloves, cardamom, ginger and garam masala.\nSome recipes substitute masoor dal for the moth dal, which is less commonly available in some regions than the other four dals."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "source": "Around the world in 80 cuisines",
+    "query": "I'm looking for a vegetarian protein—is Paneer a good substitute?",
+    "reference": "Yes, Paneer is an exceptional and highly traditional vegetarian protein substitute, widely utilised across the Indian subcontinent. It is a fresh, acid-set cheese made by curdling cow or buffalo milk with lemon juice or citric acid. Because it does not use rennet, it is strictly compatible with lacto-vegetarian diets. Paneer's most valuable culinary attribute is that it is a non-melting cheese; it retains its firm, spongy structure even when subjected to high heat. This allows it to absorb the flavours of rich gravies and be grilled on skewers, making it a perfect meat alternative in dishes like tikka masala and palak paneer.",
+    "relevant_doc_ids": [
+      "3844"
+    ],
+    "relevant_doc_similarities": [
+      0.3105
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3844",
+        "similarity": 0.3105,
+        "text": "Paneer (pronounced [/pəˈniːr/]) is a fresh acid-set cheese, common in cuisine of South Asia, made from cow milk or buffalo milk. It is a non-aged, non-melting soft cheese made by curdling milk with an acid, such as lemon juice or citric acid. Paneer was predominantly used in most north Indian dishes and is now commonly used throughout India due to its versatility as an ingredient in diverse dishes."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "source": "Wikipedia",
+    "query": "Which specific spices are responsible for the 'warmth' in Garam Masala?",
+    "reference": "Garam Masala is renowned for imparting a deep, aromatic warmth to South Asian dishes rather than sharp chilli heat. This signature warmth is primarily driven by three core spices: cinnamon (or cassia bark), cloves, and black peppercorns.",
+    "relevant_doc_ids": [
+      "3305"
+    ],
+    "relevant_doc_similarities": [
+      0.1398
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3305",
+        "similarity": 0.1398,
+        "text": "The spices used in masala chai most often include cardamom, grated ginger, and cinnamon. Also used are cloves, star anise, black peppercorns, mint, lemongrass, and more.\nMasala chai in western India often excludes cloves and black peppercorns. A small amount of salt is often added to chai in the region of Bhopal. The Kashmiri version of chai is brewed with green tea instead of black tea and has a more subtle blend of spices with a pinch of salt. This version is a bit savoury and is pink in colour, due to the addition of baking soda."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "source": "Around the world in 80 cuisines",
+    "query": "If I want something milder and creamier than Tikka Masala, which should I pick?",
+    "reference": "If you are seeking a milder and creamier alternative to Chicken Tikka Masala, Butter Chicken (Murgh Makhani) is the ideal choice. Both dishes feature tandoor-roasted chicken in a tomato-based gravy, but they diverge significantly in their sauce composition. Tikka Masala tends to be tangier, more intensely spiced, and relies heavily on a robust onion and tomato profile. Butter Chicken, originating from Delhi, prioritises a luxurious texture over complex spice heat; its gravy is heavily enriched with generous amounts of butter (makhan) and cream, resulting in a significantly milder, sweeter, and silkier dish.",
+    "relevant_doc_ids": [
+      "993"
+    ],
+    "relevant_doc_similarities": [
+      0.2766
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "993",
+        "similarity": 0.2766,
+        "text": "Butter chicken or Murgh Makhani (Hindi : मुर्ग मखनी) is a curry made from chicken cooked in a spiced tomato and butter-based (makhan) gravy. The gravy is known for its creamy, rich texture. It is similar to chicken tikka masala, which uses a tomato paste. The dish originated in Delhi, India."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "source": "Wikipedia",
+    "query": "I want something with a vinegary tang and high heat—is Vindaloo the right choice?",
+    "reference": "Yes, Vindaloo is an excellent choice for a dish with a vinegary tang and high heat. This fiery, spicy curry can be made with pork, beef, chicken, lamb, prawns, or vegetables. It features a tangy gravy where vinegar and chillies create a sharp, hot flavour profile that appeals to anyone who enjoys intense, pungent cuisine.",
+    "relevant_doc_ids": [
+      "5145"
+    ],
+    "relevant_doc_similarities": [
+      0.2559
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "5145",
+        "similarity": 0.2559,
+        "text": "Vindaloo is a curry dish known globally in its British form as a staple of curry houses and Indian restaurants, specifically a fiery, spicy dish that can be made with a choice of meats. Vindaloo's name derives from the famous Portuguese Goan dish carne de vinha d'alhos (meat with garlic vinegar) or vindalho, made with pork."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "source": "Wikipedia",
+    "query": "If I enjoy Chana Masala, will I also like Dal, or are they different?",
+    "reference": "While both Chana Masala and Dal are fundamental, legume-based dishes in South Asian cuisine, they offer different culinary experiences. Chana Masala is made using whole, firm white chickpeas simmered in a robust, tangy, and highly spiced onion and tomato gravy. Dal, conversely, is a broad term for stews made from split lentils (like moong, toor, or masoor dal) that are boiled until they lose their shape, resulting in a smooth, soup-like consistency.",
+    "relevant_doc_ids": [
+      "3843"
+    ],
+    "relevant_doc_similarities": [
+      0.2639
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3843",
+        "similarity": 0.2639,
+        "text": "Traditionally, a panchratna dal mixture contains equal quantities of toor dal, urad dal, moong dal, chana dal and masoor dal. The dal mixture is first soaked in water to soften the lentils. This mixture is then pressure-cooked for 15 minutes till the dal is cooked. The cooked dal is then flavoured with butter, chilies, cumin, cloves, cardamom, ginger and garam masala.\nSome recipes substitute masoor dal for the moth dal, which is less commonly available in some regions than the other four dals."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "source": "Wikibooks",
+    "query": "What is the primary ingredient of 'Idli'?",
+    "reference": "The primary ingredients used to create Idli, a popular South Indian steamed breakfast cake, are de-husked black lentils (urad dal) and rice. These two components are soaked, ground separately into pastes, and then combined to form a batter.",
+    "relevant_doc_ids": [
+      "4693"
+    ],
+    "relevant_doc_similarities": [
+      0.1434
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4693",
+        "similarity": 0.1434,
+        "text": "Idli sambhar is made by steaming batter consisting of fermented de-husked black lentils and rice. Sambhar is a lentil-based vegetable stew or chowder based on a broth made with tamarind, common in South Indian and Sri Lankan Tamil cuisines.\nIt is also served with coconut chutney."
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "source": "Wikibooks",
+    "query": "What is 'Payasam'?",
+    "reference": "Payasam is a traditional, sweet, spiced pudding originating from South India, closely related to the North Indian dish known as kheer. It is an integral component of South Indian culinary culture, consistently served at religious ceremonies, festivals, weddings, and traditional feasts. The dessert is typically prepared by boiling a starchy staple—most commonly rice, broken wheat, or vermicelli noodles—in milk until it thickens. It is generously sweetened, often with jaggery or sugar, and enriched with regional flavourings such as cardamom, ghee-roasted cashew nuts, and raisins.",
+    "relevant_doc_ids": [
+      "3240"
+    ],
+    "relevant_doc_similarities": [
+      0.1536
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3240",
+        "similarity": 0.1536,
+        "text": "Pandan cake, coloured and flavoured with pandan juice, this light and fluffy cake is also known as pandan chiffon.\nPayasam, a sweet spiced pudding made from starchy staples like rice or vermicelli, payasam is an integral part of traditional South Indian culture.\nPengat, a soupy dessert cooked with gula melaka and coconut milk. Also known as serawa, pengat is made with pieces of fruit like banana, jackfruit and durian, or root vegetables like sweet potatoes and tapioca. It may be reduced further into a thick dipping sauce and served with glutinous rice, roti jala, or pancakes (lempeng)."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "source": "Wikipedia",
+    "query": "What is the difference between 'Kacchi' and 'Pukki' Biryani preparation?",
+    "reference": "The primary difference between 'Kacchi' and 'Pakki' biryani lies in the state of the meat when it is combined with the rice.",
+    "relevant_doc_ids": [
+      "729"
+    ],
+    "relevant_doc_similarities": [
+      0.2823
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "729",
+        "similarity": 0.2823,
+        "text": "Biryani can be cooked using one of two techniques, pakki (\"cooked\") and kacchi (\"raw\"). In a pakki biryani, the ingredients are cooked separately (at least in part) and then arranged in layers. The different layers can be individually coloured and flavoured with a brightly-coloured spice such as turmeric or saffron. In a kacchi biryani, layers are arranged in a pot which is then sealed and cooked slowly (Dum cooking) for the food to steam in its own liquid."
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "source": "Around the world in 80 cuisines",
+    "query": "I heard about a special tea from Kashmir that is pink and salty—how is it made?",
+    "reference": "The special tea you are referring to is Kashmiri Pink Tea, traditionally known as Noon Chai or Sheer Chai. It is famously salty rather than sweet, and boasts a vibrant pink hue. The preparation is unique: green tea leaves are brewed extensively with milk and salt.",
+    "relevant_doc_ids": [
+      "2640"
+    ],
+    "relevant_doc_similarities": [
+      0.3232
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2640",
+        "similarity": 0.3232,
+        "text": "Kashmiris are heavy tea drinkers. Kashmiris don't use the word \"Kashmiri Chai\". The word \"Noon\" in Kashmiri means salt. The most popular drink is a pinkish coloured salted tea called \"noon chai\". It is made with black tea, milk, salt and bicarbonate of soda. The particular colour of the tea is a result of its unique method of preparation and the addition of soda. The Kashmiri Hindus more commonly refer to this chai as \"Sheer Chai.\" The Kashmiri Muslims refer to it as \"Noon Chai\" or \"Namkeen Chai\", both meaning salty tea. Noon Chai or Sheer Chai is a common breakfast tea in Kashmiri households and is taken with breads like baqerkhani brought fresh from Qandur (Kashmiri : کاندر ) or bakers. It is one of the most basic and essential food items in a Kashmiri household"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "source": "Around the world in 80 cuisines",
+    "query": "What ingredients are traditionally included in Kabuli pulao alongside the rice?",
+    "reference": "Kabuli Pulao, often considered the national dish of Afghanistan, is an elaborate rice pilaf distinguished by its sweet and savoury flavour profile. Alongside the parboiled and steamed basmati rice, the dish traditionally features tender chunks of meat, most commonly lamb or mutton. The defining ingredients that are layered and steamed with the rice include julienned carrots, plump raisins, and toasted nuts such as almonds and pistachios. These components are tied together with a spiced syrup infused through the rice, typically made from lamb stock, sugar, cardamom, and garam masala.",
+    "relevant_doc_ids": [
+      "9849"
+    ],
+    "relevant_doc_similarities": [
+      0.4088
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9849",
+        "similarity": 0.4088,
+        "text": "Kabuli pulao is a dish from northern Afghanistan, often considered to be the national Afghan dish. The meal is thought to be named after Kabul, the capital of Afghanistan, or perhaps a derivation of a word meaning “excellent”, and pulao is a general term for a rice dish that is parboiled then steamed with other ingredients, creating a crust on its bottom. In Kabuli pulao, these other ingredients are traditionally raisins, onion, garlic, carrots, almonds, pistachios, lamb, and a spiced syrup, which is infused through the rice, made with sugar, lamb stock, garam masala and cardamom"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "source": "Wikibooks",
+    "query": "Why is Kulfi so dense?",
+    "reference": "Kulfi is denser than ice cream because it is made from flavoured milk that is slowly condensed and caramelised together with a small quantity of rice or grain flour. Once the mixture is sufficiently reduced, dry nut pastes and aromatic spices are blended in, creating a dense frozen dessert rather than an airy one.",
+    "relevant_doc_ids": [
+      "8436"
+    ],
+    "relevant_doc_similarities": [
+      0.2371
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8436",
+        "similarity": 0.2371,
+        "text": "Kulfi (South Asian Frozen Custard)CategoryIndian recipesServings4–6Time7 hoursDifficulty\nKulfi or qulfi is a popular Indian frozen dessert similar to ice cream but denser and creamier."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "source": "Around the world in 80 cuisines",
+    "query": "I saw a video of street vendors chopping up roti on a griddle in Sri Lanka—what's in it?",
+    "reference": "The street food is Kottu Roti, a popular Sri Lankan dish. The base is godamba roti, a flatbread made from a wheat flour blend. The roti is chopped on a griddle and stir-fried with scrambled egg, onions, and chillies, along with meats such as beef, mutton, chicken, or seafood, and assorted vegetables and spices.",
+    "relevant_doc_ids": [
+      "2696"
+    ],
+    "relevant_doc_similarities": [
+      0.2145
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2696",
+        "similarity": 0.2145,
+        "text": "Kottu roti (Tamil: கொத்து ரொட்டி; Sinhala: කොත්තු රොටි), alternatively spelled kothu roti, is a Sri Lankan Tamil dish consisting of chopped roti, a meat curry dish of choice (such as beef, mutton, seafood, chicken) along with scrambled egg, onions, and chillies. A variation of the dish is found in the south Indian states of Tamil Nadu and Kerala, known as kothu parotta (Tamil: கொத்து பரோட்டா; Malayalam: കൊത്തു പൊറോട്ട), which is made using parotta instead of roti. Kottu roti can also be found internationally in restaurants in regions containing Sri Lankan diaspora populations."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "source": "Wikipedia",
+    "query": "What cooking techniques and vegetables did the Portuguese and British introduce?",
+    "reference": "European colonisation fundamentally altered the culinary landscape of the Indian subcontinent. The Portuguese, establishing trade centres like Goa in the 16th century, introduced crucial 'New World' crops resulting from the Columbian Exchange. Most notably, they brought the chilli pepper, which revolutionised Indian spice profiles, alongside tomatoes, potatoes, sweet potatoes, maize, peanuts, and cashews. They also introduced the use of vinegar as a souring agent. Later, the British introduced modern baking techniques to the subcontinent, as well as European 'English vegetables' such as cauliflower, cabbage, and turnips, which were quickly assimilated into regional cooking.",
+    "relevant_doc_ids": [
+      "1416"
+    ],
+    "relevant_doc_similarities": [
+      0.2073
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1416",
+        "similarity": 0.2073,
+        "text": "The Portuguese and British during their rule introduced cooking techniques such as baking, and foods from the New World and Europe. The new-world vegetables popular in cuisine from the Indian subcontinent include maize, tomato, potato, sweet potatoes, peanuts, squash, and chilli. Most New World vegetables such as sweet potatoes, potatoes, Amaranth, peanuts and cassava based Sago are allowed on Hindu fasting days. Cauliflower was introduced by the British in 1822. In the late 18th/early 19th century, an autobiography of a Scottish Robert Lindsay mentions a Sylheti man called Saeed Ullah cooking a curry for Lindsay's family. This is possibly the oldest record of Indian cuisine in the United Kingdom."
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "source": "Wikibooks",
+    "query": "I want to make a traditional flatbread but I don't have a tandoor—can I make a Chapati on a regular pan?",
+    "reference": "Yes, you can absolutely make a traditional chapati without a tandoor, as they are specifically designed to be cooked on a stovetop pan. Unlike naan, which requires the intense, enveloping heat of a clay tandoor oven to puff and bake its leavened dough, chapatis are a simple unleavened flatbread. They are made from whole-wheat flour (atta) and water, rolled out thin, and traditionally cooked over an open flame on a slightly concave or flat iron griddle called a 'tawa'. A standard cast-iron skillet or regular frying pan on a modern stove is a perfect substitute.",
+    "relevant_doc_ids": [
+      "4247"
+    ],
+    "relevant_doc_similarities": [
+      0.208
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4247",
+        "similarity": 0.208,
+        "text": "Many variations of flatbreads and roti are found in many cultures across the globe, from the Indian subcontinent to Africa to Oceania to the Malay Peninsula to the Americas. The roti is a traditional flatbread from the Indian subcontinent. It is normally eaten with cooked vegetables or curries; it can be used as a carrier for them. It is made most often from wheat flour, cooked on a flat or slightly concave iron griddle called a tawa. Traditionally, rotis have also been made from the flour of millet, maize, jowar, bajra, and even rice. Tandoori roti is cooked by sticking the flattened dough to the inside wall of a tandoor oven, where it bakes quickly at a high temperature"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "source": "Wikibooks",
+    "query": "What is the process of 'Tempering' (Tadka) and why is it done at the end of cooking?",
+    "reference": "Tempering, widely known as 'tadka' or 'chaunk' in the Indian subcontinent, is a crucial culinary technique used to extract and amplify the flavours of spices. The process involves rapidly roasting whole or ground spices—such as mustard seeds, cumin, and dried chillies—in very hot cooking oil or clarified butter (ghee). This intense heat liberates the fat-soluble essential oils locked within the spices. It is frequently done at the very end of cooking, especially for lentil stews (dals), where the sizzling, highly aromatic oil is poured directly over the finished dish to instantly garnish and profoundly elevate its aromatic quality.",
+    "relevant_doc_ids": [
+      "8915"
+    ],
+    "relevant_doc_similarities": [
+      0.2776
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8915",
+        "similarity": 0.2776,
+        "text": "Tempering may also refer to the chaunk or tadka, a process used in a number of Indian dishes such as Tadka Dhal. This process refers to deliberately browning whole spices in very hot oil, which is then used to either fry ingredients for the dish or to garnish the dish immediately before serving. The process of tempering roasts the spices, liberates essential oils, and enhances the aromatic quality of the dish."
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "source": "Wikibooks",
+    "query": "Are Idlis healthy?",
+    "reference": "Yes, Idlis are widely regarded as one of the healthiest breakfast options in South Asian cuisine. They are savoury cakes made from a simple batter of de-husked black lentils (urad dal) and rice. Because they are prepared by steaming rather than frying, they contain no added fats or oils and are naturally low in calories. Furthermore, the batter is allowed to naturally ferment overnight before cooking.",
+    "relevant_doc_ids": [
+      "4693"
+    ],
+    "relevant_doc_similarities": [
+      0.1151
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4693",
+        "similarity": 0.1151,
+        "text": "Idli sambhar is made by steaming batter consisting of fermented de-husked black lentils and rice. Sambhar is a lentil-based vegetable stew or chowder based on a broth made with tamarind, common in South Indian and Sri Lankan Tamil cuisines.\nIt is also served with coconut chutney."
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "source": "Wikibooks",
+    "query": "How do you make 'Ghee' from regular butter?",
+    "reference": "Ghee is a specific type of highly clarified butter. To make it from regular butter, the butter is placed in a pan and gently simmered over low heat. As it melts and boils, the water content evaporates, and the milk proteins separate from the pure butterfat. Unlike standard clarified butter, where the process stops here, making ghee requires simmering the liquid longer until the separated milk solids fall to the bottom of the pan and begin to brown and toast. This browning imparts a distinctive nutty flavour. The liquid is then carefully strained, leaving pure, high-smoke-point ghee.",
+    "relevant_doc_ids": [
+      "6360"
+    ],
+    "relevant_doc_similarities": [
+      0.3721
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "6360",
+        "similarity": 0.3721,
+        "text": "When heated, clarified butter is a golden-yellow liquid, and it will solidify into a pale, granular texture when cooled. Due to the removal of the milk solids, clarified butter has a high smoke point of about 450°F (compared to regular butter's smoke point of about 350°F).[2] Clarified butter can also be stored longer than regular butter without rancidity or off flavors.[1]"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "source": "Wikibooks",
+    "query": "What gives 'Rasgulla' its spongy texture?",
+    "reference": "The signature spongy, porous texture of the Bengali sweet Rasgulla comes from its core ingredient and its specific cooking method. The dessert is fundamentally made from 'chhena', a fresh, unaged cottage cheese obtained by curdling milk. This chhena is drained and meticulously kneaded with a small amount of semolina until it forms a smooth, elastic dough. Small balls of this dough are then boiled in a light sugar syrup. As they cook at a high temperature, the chhena expands significantly—often to four times its original size—absorbing the syrup and creating a light, airy, and incredibly spongy structure.",
+    "relevant_doc_ids": [
+      "1479"
+    ],
+    "relevant_doc_similarities": [
+      0.1641
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1479",
+        "similarity": 0.1641,
+        "text": "Odisha and neighbouring West Bengal both claim to be the origin of rasgulla, each state having a geographical indication for their regional variety of the dessert. Odisha is also known for its chhena- based sweets, including chhena poda, chhena gaja, chhena jhili, and rasabali."
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "source": "Wikibooks",
+    "query": "Explain the preparation difference between sweet and savory Pongal.",
+    "reference": "Both sweet and savoury Pongal are traditional South Indian dishes made by boiling rice and lentils until they form a soft, porridge-like consistency, but they diverge entirely in their flavouring. The savoury version, known as 'Venn Pongal', is tempered with clarified butter (ghee), black peppercorns, cumin, ginger, and curry leaves, making it a highly spiced, hearty breakfast staple. The sweet version, 'Sakkarai Pongal', is prepared as a dessert and ritual offering; it entirely omits the savoury spices, instead heavily sweetening the rice and lentil base with unrefined jaggery, and flavouring it with cardamom, ghee-roasted cashews, and raisins.",
+    "relevant_doc_ids": [
+      "3928"
+    ],
+    "relevant_doc_similarities": [
+      0.2903
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3928",
+        "similarity": 0.2903,
+        "text": "Typically pongal varieties are made with cow milk and its derivatives. Venn pongal (\"Venn\" means white) is made up of rice and lentil porridge similar to the another South Asian staple khichdi. Spices like black pepper, ginger, turmeric, asafoetida, cashews, cumin, curry leaves, are used along with ghee (clarified butter), mung beans, and salt. In South India, it is commonly eaten for breakfast with coconut chutney and coffee.\nSakkarai pongal (\"Sakkarai\" meaning sweet or sugar) is made with jaggery, mixed with cardamom, cashews, raisins, nutmeg, and ghee. It is often served as a prasadam after being offered to the deities. Other variations include Kozhi pongal (\"Kozhi\" meaning chicken) made with chicken meat and Sanyasi pongal (\"Sanyasi\" meaning ascetic or monk) made with vegetables."
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "source": "Wikipedia",
+    "query": "How did the partition of India in 1947 affect the culinary landscape?",
+    "reference": "The Partition of India in 1947 caused massive population migrations that profoundly reshaped the region's culinary landscape, serving as a massive catalyst for food exchange. As millions of refugees crossed the newly drawn borders, they brought their regional cuisines with them. Most notably, Punjabi Hindu migrants from cities like Peshawar relocated to northern India, particularly Delhi. They brought the clay tandoor oven and specific meat preparations with them, subsequently popularising tandoori chicken and related dishes across post-independence India. Similarly, migrating communities like the Sindhis and Muhajirs brought their distinct flavour profiles and recipes into new regions, permanently blending culinary traditions.",
+    "relevant_doc_ids": [
+      "4739"
+    ],
+    "relevant_doc_similarities": [
+      0.1882
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4739",
+        "similarity": 0.1882,
+        "text": "Tandoori chicken as a dish originated in the Punjab before the independence of partition of India. In the late 1940s, tandoori chicken was popularised at Moti Mahal in the locality of Daryaganj in New Delhi by Kundan Lal Jaggi, Kundan Lal Gujral and Thakur Das Magu, who were Punjabi Hindu migrants from Peshawar as well as the founders of the Moti Mahal restaurant. They used to work at a small eatery called Moti Mahal, owned by a man named Mokha Singh Lamba in Peshawar, British India, from the 1920s to 1947.\nTandoori chicken was popularised in post-independence India by Moti Mahal, Daryaganj in Delhi when it was served to the first Prime Minister of India, Jawaharlal Nehru. There, tandoori chicken became a standard offering at official banquets."
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "source": "Wikipedia",
+    "query": "Who introduced the concept of 'Tea' as a commercial crop in South Asia?",
+    "reference": "The concept of tea as a large-scale commercial crop in South Asia was introduced by the British East India Company during the 19th century. While tea plants grew naturally in regions like Assam, local populations historically utilised them primarily for medicinal purposes.",
+    "relevant_doc_ids": [
+      "3300"
+    ],
+    "relevant_doc_similarities": [
+      0.2571
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3300",
+        "similarity": 0.2571,
+        "text": "In the 1830s, the British East India Company became concerned about the Chinese monopoly on tea, which constituted most of its trade and supported the enormous consumption of tea in Great Britain of around 1 pound (0.45 kg) per person per year. British colonists had recently noticed the existence of the Assamese tea plants and began to cultivate tea plantations locally. In 1870, over 90% of the tea consumed in Great Britain was still of Chinese origin, but by 1900, this had dropped to 10%, largely replaced by tea grown in India (50%) and Ceylon (33%)."
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "source": "Wikipedia",
+    "query": "Which historical empire popularized the tandoor for baking meats?",
+    "reference": "The tandoor, a cylindrical clay oven, was heavily popularised across the Indian subcontinent by the Mughal Empire.",
+    "relevant_doc_ids": [
+      "3417"
+    ],
+    "relevant_doc_similarities": [
+      0.233
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3417",
+        "similarity": 0.233,
+        "text": "Mughlai cuisine consists of delicately-spiced dishes developed or popularised in the early-modern Indo-Persian cultural centres of the Mughal Empire. It represents a combination of cuisine of the Indian subcontinent with the cooking styles and recipes of Persian cuisine. The Mughals introduced foods such as stuffed meat and poultry, leavened bread, pilau, and dried fruits to the region. They brought cooking methods including the tandoor clay oven, the braising of meat, the practice of marinating meat in yoghurt, and the making of cheese. They incorporated India's spices and vegetables with these to create a distinctive cuisine. Sweetmeats too were much liked by the Mughals; these included halva, rice desserts, and falooda made with vermicelli in syrup."
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "source": "Wikipedia",
+    "query": "Is 'Anglo-Indian' food a legitimate fusion style with its own unique dishes?",
+    "reference": "Yes, Anglo-Indian food is a legitimate fusion cuisine with its own unique dishes. It blends aspects of Indian and international culinary traditions, particularly combining British and Indian flavours. This fusion reflects the diverse cultural influences of the British Raj, producing a coherent repertoire that integrates the heritage and adaptations of Indian cooking with European preparation methods.",
+    "relevant_doc_ids": [
+      "1519"
+    ],
+    "relevant_doc_similarities": [
+      0.3071
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1519",
+        "similarity": 0.3071,
+        "text": "Anglo-Indian cuisine developed during the period of British colonial rule in India, as British officials interacted with their Indian cooks.\nWell-known Anglo-Indian dishes include chutneys, salted beef tongue, kedgeree, ball curry, fish rissoles, and mulligatawny soup."
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "source": "Around the world in 80 cuisines",
+    "query": "I'm looking for a specific Pakistani beef stew that is slow-cooked overnight?",
+    "reference": "The specific slow-cooked beef stew you are looking for is Nihari. It is an incredibly rich, aromatic dish deeply popular in Pakistan and among the Muslim populations of Northern India. Traditionally, the stew is prepared using beef shank (or occasionally lamb or mutton), which is simmered overnight over a very low flame. This extensive cooking process allows the meat to become fall-off-the-bone tender while extracting deep flavours from the bone marrow. The dark, thick gravy is heavily spiced with a complex blend including fennel, nutmeg, and long pepper, and is famously eaten at dawn for breakfast.",
+    "relevant_doc_ids": [
+      "7200"
+    ],
+    "relevant_doc_similarities": [
+      0.1868
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "7200",
+        "similarity": 0.1868,
+        "text": "Recipes using beef brisket  Recipes using beef chuck  Recipes using beef flank  Recipes using ground beef  Recipes using beef loin  Recipes using beef rib  Recipes using beef round  Recipes using beef shank  Recipes using veal 20-Minute Beef Stroganoff Ager Soup Algerian Couscous with Meat and Vegetables Alicha Wot (Mild Ethiopian Stew) Arambasici (Croatian Sour Cabbage Rolls) Ashwe Soup Ata Ekuru (Ekuru Sauce) Au Jus Sandwich Awaze Tibs (Spicy Ethiopian Meat Stir-Fry) Barbecue Fried Rice Bazeen bil Lahm (Libyan Meat Bazeen) Beef and Barley Stew Beef Croquettes Beef Fajitas Beef Gravy Soup Beef Heart Kabobs (Anticuchos) Beef Jerky Beef Muchomo (Ugandan Beef Skewers) Beef Pasties Beef Skewers with Baguette Slices Beef Stew I Beef Stew II Beef Stock Beef Tongue with Chiles, Corn and Tomato"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "source": "Wikipedia",
+    "query": "What is the main ingredient of 'Haleem' that gives it its porridge-like consistency?",
+    "reference": "The distinct, thick, porridge-like consistency of Haleem is primarily achieved through the extensive use of grains—most notably pounded wheat and barley—combined with various lentils.",
+    "relevant_doc_ids": [
+      "9878"
+    ],
+    "relevant_doc_similarities": [
+      0.1387
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9878",
+        "similarity": 0.1387,
+        "text": "Haleem is a thick stew or soup that is enjoyed widely throughout the Middle East, Central Asia and the Indian subcontinent. It is always made with meat (often lamb or beef), a grain such as wheat, barley or sometimes rice to thicken it, and some variety of lentils. The main constant in this recipe is the time taken to cook it, which can be hours over a low heat, reducing it to a thick, homogenous paste. I made mine with beef chunks, mixed lentils (yellow, black, brown, green) and barley, stewed along with garlic, ginger, saffron, fenugreek, coriander, cumin, chaat masala, turmeric, chilli and garam masala, and garnished it with fried onions, coriander and lime"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "source": "Wikipedia",
+    "query": "Is Vindaloo a traditional Indian dish, and what gives it that sharp flavor?",
+    "reference": "Vindaloo is a traditional Luso-Indian dish originating from the coastal state of Goa, bearing heavy influences from centuries of Portuguese colonisation. It is an adaptation of the Portuguese dish 'carne de vinha d'alhos', which translates to meat cooked in garlic and wine vinegar. This generous use of vinegar, alongside heavy quantities of garlic, is exactly what gives the curry its signature sharp, highly acidic tang. Goan cooks adapted the recipe by integrating potent local spices and fierce Kashmiri chillies, creating a fiery, sweet-and-sour pork curry that is distinct from typical Indian gravies.",
+    "relevant_doc_ids": [
+      "5147"
+    ],
+    "relevant_doc_similarities": [
+      0.2522
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "5147",
+        "similarity": 0.2522,
+        "text": "The Portuguese founded their State of India in 1501; Goa became its capital in 1530.  \nA standard element of Goan cuisine derived from the Portuguese carne de vinha d'alhos (\"meat in garlic wine\"), vindalho or vindaloo is a dish of pork marinated in vinegar and garlic. This was adapted by the local Goan cooks with the substitution of palm vinegar for the wine, and the addition of spices."
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "source": "Around the world in 80 cuisines",
+    "query": "What's the secret to Butter Chicken's rich texture?",
+    "reference": "The secret to the uniquely rich and luxurious texture of Butter Chicken (Murgh Makhani) lies primarily in the composition of its 'makhan' (butter) gravy. The sauce is meticulously prepared using a base of pureed tomatoes that is heavily enriched with generous amounts of butter, fresh cream, and often ground almonds. This combination tempers the acidity of the tomatoes and provides a silky, velvety mouthfeel. Furthermore, the chicken pieces are marinated overnight in a yoghurt and spice blend before being roasted in a tandoor; these juices integrate into the sauce, adding depth and ensuring the meat remains exceptionally tender.",
+    "relevant_doc_ids": [
+      "993"
+    ],
+    "relevant_doc_similarities": [
+      0.2147
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "993",
+        "similarity": 0.2147,
+        "text": "Butter chicken or Murgh Makhani (Hindi : मुर्ग मखनी) is a curry made from chicken cooked in a spiced tomato and butter-based (makhan) gravy. The gravy is known for its creamy, rich texture. It is similar to chicken tikka masala, which uses a tomato paste. The dish originated in Delhi, India."
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "source": "Wikibooks",
+    "query": "What is 'Dhokla' and is it served as a main dish or a snack?",
+    "reference": "Dhokla is a highly popular vegetarian culinary specialty originating from the Indian state of Gujarat. It is primarily served as a snack, known locally as 'farsan', rather than a main course, though it can accompany larger meals.",
+    "relevant_doc_ids": [
+      "8396"
+    ],
+    "relevant_doc_similarities": [
+      0.1702
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "8396",
+        "similarity": 0.1702,
+        "text": "Dhokla (Steamed Black Gram Bread) CategoryIndian recipesYield4 piecesTime1 hourDifficulty\n\n\nDhokla is a Gujarati snack that is made with black gram. It is not to be confused with khaman, a variant made from besan (chickpea flour). It is eaten as a side dish with the main meal and is usually tangy and slightly sweet in taste."
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "source": "Around the world in 80 cuisines",
+    "query": "What is the primary difference between a Karachi-style Biryani and a Lucknawi one?",
+    "reference": "The primary difference between a Karachi-style Biryani and a Lucknawi (or Awadhi) Biryani lies in their spice levels and specific ingredient additions.",
+    "relevant_doc_ids": [
+      "9750"
+    ],
+    "relevant_doc_similarities": [
+      0.2186
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9750",
+        "similarity": 0.2186,
+        "text": "Simple biryani\nChicken biryani\nHyderabad biryani\nSindhi biryani\nKatchi biryani\nThalassery biryani"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "source": "Wikipedia",
+    "query": "What vegetables did the Portuguese introduce to the Indian subcontinent?",
+    "reference": "The Portuguese introduced several important vegetables to the Indian subcontinent from the Americas, including maize, tomatoes, potatoes, sweet potatoes, peanuts, squashes, and chilli peppers.",
+    "relevant_doc_ids": [
+      "1416"
+    ],
+    "relevant_doc_similarities": [
+      0.2062
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1416",
+        "similarity": 0.2062,
+        "text": "The Portuguese and British during their rule introduced cooking techniques such as baking, and foods from the New World and Europe. The new-world vegetables popular in cuisine from the Indian subcontinent include maize, tomato, potato, sweet potatoes, peanuts, squash, and chilli. Most New World vegetables such as sweet potatoes, potatoes, Amaranth, peanuts and cassava based Sago are allowed on Hindu fasting days. Cauliflower was introduced by the British in 1822. In the late 18th/early 19th century, an autobiography of a Scottish Robert Lindsay mentions a Sylheti man called Saeed Ullah cooking a curry for Lindsay's family. This is possibly the oldest record of Indian cuisine in the United Kingdom."
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "source": "Wikibooks",
+    "query": "What is the difference between Roti and Paratha?",
+    "reference": "Roti and Paratha are both fundamental South Asian flatbreads made from stone-ground whole-wheat flour (atta), but they differ entirely in their preparation and cooking technique. Roti (also called chapati) is the simplest, everyday bread; it is an unleavened dough rolled flat and cooked dry on a hot griddle (tawa) or open flame until it puffs up. Paratha, on the other hand, is a richer, more elaborate variant. The dough is repeatedly smeared with ghee or oil, folded, and rolled out to create distinct, flaky layers before being pan-fried, resulting in a heavier, crispier, and pastry-like flatbread.",
+    "relevant_doc_ids": [
+      "4253"
+    ],
+    "relevant_doc_similarities": [
+      0.1819
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4253",
+        "similarity": 0.1819,
+        "text": "Roti was initially introduced to South Africa by Indian migrants during the 19th century, and subsequently became incorporated into Durban cuisine. It is widely eaten by the Indian communities living in South Africa, and is either eaten as a flat bread or a wrap with locally made curries.\nRoti is also often eaten in Cape Coloured and Cape Malay Communities. Two types of roti are eaten: chapati/flat roti and paratha/flaky roti. Flaky roti is also called Malay roti. When eaten with a curry filling, usually mutton, chicken or mince, the roti is called a Salomie. \nA roti gatsby is a popular takeaway dish where the bread of the filled gatsby, a popular sandwich is replaced several rotis and folded."
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "source": "Wikipedia",
+    "query": "What does the 'Kacchi' method involve in Biryani?",
+    "reference": "The 'Kacchi' method, famously utilised in creating Hyderabadi biryani, translates to 'raw' and represents a highly skilled culinary technique. It involves marinating raw meat—typically goat or mutton—in a tenderising mixture of yoghurt, papaya paste, and robust spices.",
+    "relevant_doc_ids": [
+      "5122"
+    ],
+    "relevant_doc_similarities": [
+      0.1532
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "5122",
+        "similarity": 0.1532,
+        "text": "Hyderabadi biryani is India's most famous biryani; some say biryani is synonymous with Hyderabad. Hyderabadi biryani developed in Hyderabad Subah under the rule of Asaf Jah I, who was first appointed as the governor of Deccan by the Mughal Emperor Aurangzeb. It is made with basmati rice, spices and goat meat. Popular variations use chicken instead of goat meat. There are various forms of Hyderabadi biryani, such as kachay gosht ki biryani or dum biryani, where goat meat is marinated and cooked along with the rice. It is left on a slow fire or dum for a fragrant and aromatic flavour."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "source": "Around the world in 80 cuisines",
+    "query": "I have rice, meat, saffron, and yogurt. What South Asian food can I make?",
+    "reference": "With rice, meat, saffron, and yoghurt, you have the exact core ingredients required to make Biryani, a majestic and highly celebrated mixed rice dish from South Asia. The yoghurt is essential for marinating and tenderising the meat (like chicken, lamb, or beef), a technique inherited from Persian culinary traditions.",
+    "relevant_doc_ids": [
+      "716"
+    ],
+    "relevant_doc_similarities": [
+      0.1639
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "716",
+        "similarity": 0.1639,
+        "text": "Biryani is a mixed rice dish originating in South Asia, traditionally made with rice, meat (chicken, goat, beef) or seafood (prawns or fish), vegetables, and spices. It was present in Mughal-era India, though the precise date and place of origin are debated. It is thought to derive from a Persian rice dish, either pilau or birinj biryan. The dish makes use of slow-cooking as in Persian pilau, combined with Persian-style yoghurt-marinated meat and a spicy Indian style of cooking; it was likely developed in the Mughal court kitchens. It is also possible that biryani was brought to South India before the Mughal era, or that pilau was brought to India and biryani was developed from it before being adopted by the Mughals."
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "source": "Wikipedia",
+    "query": "I read about 'Jain Vegetarianism'—how does it change the way people cook?",
+    "reference": "Jain vegetarianism fundamentally alters cooking by enforcing dietary restrictions based on the strict principle of non-violence (ahimsa). Beyond adhering to a rigorous lacto-vegetarian diet that completely excludes meat, fish, and eggs, Jains completely avoid the consumption of all root vegetables. This means everyday culinary staples like onions, garlic, potatoes, and carrots are entirely banned from the kitchen. The religious rationale is that harvesting root crops destroys the entire plant and invariably kills microscopic organisms in the soil. Consequently, Jain cooks have developed highly innovative techniques to build flavour profiles using alternative spices and above-ground vegetables, such as using asafoetida instead of garlic.",
+    "relevant_doc_ids": [
+      "1530"
+    ],
+    "relevant_doc_similarities": [
+      0.2226
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1530",
+        "similarity": 0.2226,
+        "text": "Jains follow a strict form of lacto-vegetarianism, known as Jain vegetarianism, which in addition to being completely lacto-vegetarian, also excludes all root vegetables such as carrots and potatoes because when the root is pulled up, organisms that live around the root also die.\nMuslims do not eat pork or pork products. They consume buffalo and beef products.\nIn certain North-Eastern regions, canines are part of culinary heritage. While only some communities eat dog meat, it is presently neither universal nor widely consumed. Nevertheless, it has been a constant source of stereotype and racial discrimination against people from the region."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "source": "Wikipedia",
+    "query": "If a diner follows strict Jain vegetarianism, which staple ingredients in Chana Masala must be removed?",
+    "reference": "If a diner follows strict Jain vegetarianism, the onions and garlic must be entirely removed from the Chana Masala recipe. Jain dietary laws strictly forbid the consumption of any root vegetables that grow below the earth, as pulling up the root is believed to destroy the entire plant and harm microscopic organisms living in the soil. Since traditional Chana Masala relies heavily on an onion and garlic paste for its thick, savoury gravy, a Jain preparation would need to substitute these ingredients—often using asafoetida (hing), ginger, and tomato puree to replicate the dish's robust flavour without violating religious principles.",
+    "relevant_doc_ids": [
+      "1102"
+    ],
+    "relevant_doc_similarities": [
+      0.1831
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1102",
+        "similarity": 0.1831,
+        "text": "Along with chickpeas, the ingredients of chana masala typically include a base of onions, garlic, ginger, and chili peppers; chopped tomatoes to form the tomato sauce; and herbs and spices, such as amchoor, coriander, cumin, garam masala, and turmeric.\nTo prepare chana masala, raw chickpeas are soaked overnight in water. They are then drained, rinsed, and cooked with onions, tomatoes, and spices.\nIt is sometimes garnished with cilantro and lemon or lime wedges.\n\n\n== References =="
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "source": "Wikipedia",
+    "query": "Discuss the shift in tea production from medicinal to commercial in the 19th century.",
+    "reference": "Prior to the 19th century, indigenous tea plants grew wild in regions like Assam, but Indians primarily consumed them for their herbal and medicinal properties. The shift to massive commercial production was orchestrated by the British East India Company in the 1830s. Driven by the enormous domestic consumption of tea in Great Britain and the urgent strategic need to break China's lucrative monopoly on the global tea trade, British colonists established vast, large-scale tea plantations in India. By cultivating native Assamese strains, they successfully transformed tea into a major colonial cash crop, eventually dominating the global market by the early 1900s.",
+    "relevant_doc_ids": [
+      "3300"
+    ],
+    "relevant_doc_similarities": [
+      0.3251
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3300",
+        "similarity": 0.3251,
+        "text": "In the 1830s, the British East India Company became concerned about the Chinese monopoly on tea, which constituted most of its trade and supported the enormous consumption of tea in Great Britain of around 1 pound (0.45 kg) per person per year. British colonists had recently noticed the existence of the Assamese tea plants and began to cultivate tea plantations locally. In 1870, over 90% of the tea consumed in Great Britain was still of Chinese origin, but by 1900, this had dropped to 10%, largely replaced by tea grown in India (50%) and Ceylon (33%)."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "source": "Wikipedia",
+    "query": "Analyze the role of the Mughal Empire in popularizing tandoori-style cuisine.",
+    "reference": "While archaeological evidence suggests that clay ovens existed in the Indian subcontinent since the ancient Harappan civilization, it was the Mughal Empire that truly popularised and refined tandoori-style cuisine. Establishing their rule in the 16th century, the Mughals brought sophisticated Indo-Persian culinary traditions to the region. They extensively utilized the intense, enclosed heat of the tandoor clay oven not only for baking leavened flatbreads like naan but also for roasting meats. By introducing the technique of marinating meats in yoghurt and aromatic spices before tandoor baking, the Mughals laid the foundational practices that define modern tandoori cuisine across Northern India.",
+    "relevant_doc_ids": [
+      "3417"
+    ],
+    "relevant_doc_similarities": [
+      0.2004
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3417",
+        "similarity": 0.2004,
+        "text": "Mughlai cuisine consists of delicately-spiced dishes developed or popularised in the early-modern Indo-Persian cultural centres of the Mughal Empire. It represents a combination of cuisine of the Indian subcontinent with the cooking styles and recipes of Persian cuisine. The Mughals introduced foods such as stuffed meat and poultry, leavened bread, pilau, and dried fruits to the region. They brought cooking methods including the tandoor clay oven, the braising of meat, the practice of marinating meat in yoghurt, and the making of cheese. They incorporated India's spices and vegetables with these to create a distinctive cuisine. Sweetmeats too were much liked by the Mughals; these included halva, rice desserts, and falooda made with vermicelli in syrup."
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "source": "Wikipedia",
+    "query": "Which Anglo-Indian dish is famously attributed to the UK rather than the subcontinent?",
+    "reference": "Chicken Tikka Masala is the most famous Anglo-Indian dish widely attributed to having originated in the United Kingdom rather than the Indian subcontinent.",
+    "relevant_doc_ids": [
+      "1164"
+    ],
+    "relevant_doc_similarities": [
+      0.237
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1164",
+        "similarity": 0.237,
+        "text": "Chicken tikka masala is now a true British national dish, not only because it is the most popular, but because it is a perfect illustration of the way Britain absorbs and adapts external influences. Chicken tikka is an Indian dish. The masala sauce was added to satisfy the desire of British people to have their meat served in gravy.\nThe social scientists Binod Baral and Basanta Adhikari carried out a statistical survey of people's views of the role of chicken tikka masala in the UK; the participants lived in the UK and had eaten in British Indian restaurants. They write that the dish \"represents the fusion of British and Indian culinary traditions\", and \"serves as a symbol of multicultural society\". In their view, it has contributed to cultural exchange between the communities involved."
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "source": "Wikipedia",
+    "query": "Explain the linguistic evolution of the term 'curry' from Dravidian roots.",
+    "reference": "The English term 'curry' derives directly from the Dravidian language family of South India, specifically the Tamil word 'kari'. Historically, 'kari' referred to a spiced sauce or a relish eaten with boiled rice. During the colonial era, the British East India Company and earlier Portuguese traders adopted this local word, anglicising it to 'curry' (or 'carriel' by the Portuguese). However, the British altered its meaning, using it as a convenient, catch-all umbrella term to describe almost any heavily spiced, gravy-based dish from the subcontinent, thereby imposing a monolithic European concept onto a highly diverse regional food culture.",
+    "relevant_doc_ids": [
+      "1581"
+    ],
+    "relevant_doc_similarities": [
+      0.2202
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1581",
+        "similarity": 0.2202,
+        "text": "The English word \"curry\" is derived from the Dravidian language family, possibly by way of Dutch carrijl, Portuguese caris or caril, or some combination of these. The Dravidian source may be Tamil கறி kaṟi, (\"a spiced mixture with fish, meat or vegetable, eaten with boiled rice\"), or a mingled borrowing from multiple Dravidian languages. Other Dravidian languages, namely Malayalam (കറി kari, \"hot condiments; meats, vegetables\"), Middle Kannada, Kodava, and Telugu have similar words."
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "source": "Wikibooks",
+    "query": "Justify why Raita is considered a functional accompaniment to spicy dishes.",
+    "reference": "Raita serves as a cooling accompaniment to spicy curries and hot dishes, helping to balance the heat and make them more palatable. Its natural cooling properties from yoghurt reduce the intensity of chilli heat, allowing the other spices and ingredients to shine through. Fresh herbs like cilantro, mint, and cucumber further refresh the palate and enhance the overall dining experience, making raita an effective and refreshing contrast to intensely spiced food.",
+    "relevant_doc_ids": [
+      "654"
+    ],
+    "relevant_doc_similarities": [
+      0.2202
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "654",
+        "similarity": 0.2202,
+        "text": "Raitas are prepared by mixing thick dahi (yoghurt) with several vegetable, herbs, and seasonings.\n\nLauki raita – bottle gourd raita\nKheera-gajar raita – cucumber-carrot raita\nPudina raita – mint raita\nBundi raita – bundi are rain drop size fried balls of chickpea flour batter\nSarson raita – mustard raita\nZeera raita – roasted cumin raita"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "source": "Wikipedia",
+    "query": "Identify the standard spices you should grind together for a Garam Masala that provides 'warmth'.",
+    "reference": "To make a Garam Masala focused on warmth rather than chilli heat, grind together cinnamon (dalchini), cloves, cardamom, cumin, and black peppercorns. These core spices provide the signature aromatic warmth of a traditional blend.",
+    "relevant_doc_ids": [
+      "7881"
+    ],
+    "relevant_doc_similarities": [
+      0.1911
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "7881",
+        "similarity": 0.1911,
+        "text": "Despite the modern understanding of \"hot\", garam masala does not typically contain chiles.[3] Instead, it contains a blend of warming spices—commonly cinnamon, cumin, cardamom, coriander, clove, and peppercorn form the base.[1][2][4][5][3] Nutmeg, tej pat, fennel, star anise, mace, ginger, and mustard seed may also be added according to the cook's preference. Note that regional variations exist, and even individual families may have their own blends.\n\nTypically, the spices are toasted whole in order to develop a more complex flavor before combining and grinding to a powder.[1][3][4] A \"wet\" garam masala refers to these spices when combined with liquid, such as water or coconut milk.[1][2]"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "source": "Around the world in 80 cuisines",
+    "query": "Which Pashtun meat dish is distinguished by pomegranate seeds and its flat form?",
+    "reference": "The Chapli Kebab is the renowned Pashtun meat dish distinguished by its unique flat form and the inclusion of pomegranate seeds.",
+    "relevant_doc_ids": [
+      "9881"
+    ],
+    "relevant_doc_similarities": [
+      0.2012
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9881",
+        "similarity": 0.2012,
+        "text": "Chapli kebab originates from Peshawar in northwest Pakistan (and is therefore also sometimes called Peshwari kebab), but is now popular all over the country, as well as in India and Afghanistan. It can be served at barbecues, by street vendors, in lunch boxes, by restaurants or home cooks. The word chapli comes from a Pashto word meaning “flat”, which refers to the classic shape of the kebab which resembles a round hamburger patty. However, there are also some who argue it comes from another word meaning “sandal”, and that the kebabs are supposed to resemble the size and thickness of the front sole of a traditional shoe"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "source": "Around the world in 80 cuisines",
+    "query": "How is a Karachi Biryani different from other types regarding spice and specific fruits?",
+    "reference": "Karachi-style Biryani distinguishes itself from other regional biryanis, such as the milder, aromatic Lucknawi variant, through its exceptionally high spice levels and the inclusion of specific fruits and root vegetables. It is renowned for being robustly spiced and fiery. The most defining characteristic is its unique incorporation of dried sour plums, known as 'aloo bukhara', which impart a distinctive, tart sweetness that cuts through the rich, heavy spices.",
+    "relevant_doc_ids": [
+      "9750"
+    ],
+    "relevant_doc_similarities": [
+      0.1944
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9750",
+        "similarity": 0.1944,
+        "text": "Simple biryani\nChicken biryani\nHyderabad biryani\nSindhi biryani\nKatchi biryani\nThalassery biryani"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "source": "Wikipedia",
+    "query": "Identify the specific community in Kerala responsible for the historical origin of Calicut Halwa.",
+    "reference": "The historical origin of Calicut Halwa (Kozhikode Halwa) in Kerala is attributed to the Gujarati merchant community that migrated to and settled in Calicut, a major historical trading hub on the Malabar Coast.",
+    "relevant_doc_ids": [
+      "1461"
+    ],
+    "relevant_doc_similarities": [
+      0.2445
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1461",
+        "similarity": 0.2445,
+        "text": "Halva is one of the most commonly found or easily recognised sweets in bakeries throughout Kerala, and originated from the Gujarathi community in Calicut. Europeans used to call the dish \"sweetmeat\" due to its texture, and a street in Kozhikode where became named Sweet Meat Street during colonial rule. This is mostly made from maida (highly refined wheat), and comes in various flavours, such as banana, ghee or coconut. However, karutha haluva (black haluva) made from rice is also very popular."
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "source": "Wikibooks",
+    "query": "Explain the role of 'Chhena' in syrupy South Asian desserts.",
+    "reference": "Chhena plays a foundational role in the creation of numerous iconic, syrupy South Asian desserts, particularly in Bengali and Odia cuisines. It is a fresh, unaged cottage cheese produced by curdling boiling milk with an acid like lemon juice. Unlike melting cheeses, chhena has a unique, pliable texture. When thoroughly kneaded, often with a touch of semolina, it forms a smooth, elastic dough that can be rolled into dumplings. When these chhena dumplings are boiled in light sugar syrups, they expand massively, developing a highly porous, spongy structure that soaks up and retains the sweet syrup, resulting in delicacies like Rasgulla and Rasmalai.",
+    "relevant_doc_ids": [
+      "3810"
+    ],
+    "relevant_doc_similarities": [
+      0.1825
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3810",
+        "similarity": 0.1825,
+        "text": "Chhena murki is a sweet made from chhena, milk, and sugar. It originated in Bhadrak, but is now popular throughout Odisha and other parts of India. To prepare chhena murki, milk and sugar are boiled to a thick consistency. Chhena is soaked in the mixture. Flavorings and spices are typically added."
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "source": "Wikibooks",
+    "query": "Describe the physical characteristics of a 'Tawa' and its utility.",
+    "reference": "A Tawa is a concave metal pan used on an open stove to cook unleavened flatbreads such as chapatis and bhakris. Its shape allows for easy flipping and shaping of the dough, and it is traditionally used for cooking breads and similar preparations.",
+    "relevant_doc_ids": [
+      "9336"
+    ],
+    "relevant_doc_similarities": [
+      0.1571
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "9336",
+        "similarity": 0.1571,
+        "text": "Cast iron pans can be used for other kinds of cooking as well, although their heaviness makes them somewhat awkward for making, say, crepes, or any other kind of cooking where the pan needs to be moved around a lot during cooking. Cast iron is also less conductive than other materials such as aluminium and copper. This results in the aforementioned excellent heat retention, but also means that cast iron cookware takes longer to heat up and cool down."
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "source": "Wikipedia",
+    "query": "Identify the primary legume used as the structural base for Dosa.",
+    "reference": "The primary legume used as the structural base for a traditional South Indian Dosa is black gram (urad dal).",
+    "relevant_doc_ids": [
+      "1931"
+    ],
+    "relevant_doc_similarities": [
+      0.2021
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1931",
+        "similarity": 0.2021,
+        "text": "Masala dosa is a roasted dosa served with potato curry, chutney, and sambar, while saada (plain) dosa is prepared with a lighter texture; paper dosa is a thin and crisp version. Rava dosa is made crispier using semolina. Newer versions include Chinese dosa, cheese dosa, paneer dosa, and pizza dosa.\nThough dosa is typically made with rice and lentils, other versions exist."
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "source": "Wikibooks",
+    "query": "Why does Naan require a Tandoor for its specific texture compared to Roti?",
+    "reference": "Naan requires a tandoor—a traditional cylindrical clay oven—because its unique texture depends on intense, enveloping heat. Unlike a roti, which is a simple unleavened dough cooked on a flat stovetop pan (tawa), naan is a leavened bread containing yeast or baking powder. When the wet naan dough is slapped against the blazing hot inner walls of the tandoor, the extreme temperature (often reaching 480°C/900°F) causes the moisture inside the dough to instantly turn to steam. This rapid expansion activates the leavening agents, creating large air pockets that yield a soft, fluffy interior while simultaneously producing a charred, blistered exterior.",
+    "relevant_doc_ids": [
+      "11"
+    ],
+    "relevant_doc_similarities": [
+      0.2219
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "11",
+        "similarity": 0.2219,
+        "text": "Naan () is a leavened, oven-baked or tawa-fried flatbread, that can also be baked in a tandoor. It is characterised by a light and fluffy texture and golden-brown spots from the baking process. Naan is used in many cuisines worldwide.\nComposed of white or wheat flour and combined with a leavening agent, typically yeast, naan dough develops air pockets that contribute to its fluffy and soft texture. Additional ingredients for crafting naan include warm water, salt, ghee and yogurt, with optional additions like milk, egg, or honey. Baking powder or baking soda can be used instead of yeast to reduce the preparation time for the bread."
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "source": "Around the world in 80 cuisines",
+    "query": "Identify the specific variety of carp traditionally preferred for Bengali fish curries.",
+    "reference": "In traditional Bengali cuisine, the specific variety of fish most highly preferred for fish curries is the Rohu (rui). Rohu is a large freshwater carp native to the river systems of South Asia.",
+    "relevant_doc_ids": [
+      "3952"
+    ],
+    "relevant_doc_similarities": [
+      0.2027
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3952",
+        "similarity": 0.2027,
+        "text": "Since Punjab is a landlocked region, freshwater fish, and not marine fish, forms an important part of the cuisine. Carp, rohu and catfish are the most commonly prepared fish. Other fish types include thela machi and tilapia. Recently, shrimp has been introduced. Fish tikka is an Amritsari speciality."
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "source": "Wikipedia",
+    "query": "Analyze the impact of Persian culinary traditions on the development of modern Biryani.",
+    "reference": "Persian culinary traditions significantly shaped the development of modern biryani. Persian cuisine blended with Indian flavours in the Mughal royal kitchens to create a uniquely rich, flavourful dish. The Persian techniques of marinating meat in yoghurt and using aromatic spices — alongside the delicate pilau method — merged seamlessly with Indian spicy rice preparations. Slow steam-cooking ('dum') became central to the resulting fusion. The integration of Persian refinement with vibrant Indian spices gave rise to the layered, aromatic dish known as biryani, a hallmark of Mughal-era culinary creativity.",
+    "relevant_doc_ids": [
+      "722"
+    ],
+    "relevant_doc_similarities": [
+      0.2883
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "722",
+        "similarity": 0.2883,
+        "text": "The historian of food Lizzie Collingham writes that the modern biryani developed in India (Hindustan) in the royal kitchens of the Mughal Empire, specifically during the rule of the emperor Akbar (1556–1605), and is a mix of the native spicy rice dishes of South Asia, Persian yoghurt-marinated meat, and the Persian pilau style of garnished rice.  Collingham writes that \"in the kitchens [of the Mughal court]... the delicately flavoured Persian pilau met the pungent and spicy rice dishes of Hindustan to create the classic Mughlai dish, biryani\"."
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "source": "Wikibooks",
+    "query": "Explain why Jaggery is often used in traditional sweets instead of white sugar.",
+    "reference": "Jaggery is often used in traditional South Asian sweets instead of white sugar because it offers a uniquely rich, complex flavour profile characteristic of Indian and Southeast Asian cuisine. Unlike neutral refined sugar, jaggery retains natural flavour compounds and minerals that provide earthy, caramel-like depth. Its natural sweetness enhances texture and mouthfeel, and its versatility supports a wide range of traditional desserts from simple sweets to festival specialities.",
+    "relevant_doc_ids": [
+      "3307"
+    ],
+    "relevant_doc_similarities": [
+      0.2118
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "3307",
+        "similarity": 0.2118,
+        "text": "White sugar, brown sugar, demerara sugar, honey, and jaggery are all used as sweeteners in chai."
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "source": "Wikipedia",
+    "query": "Identify the city that became the hub for tandoori cuisine post-1947.",
+    "reference": "Following the Partition of India in 1947, New Delhi became the main hub for tandoori cuisine as Punjabi refugee chefs migrated from Peshawar and brought their tandoor traditions with them.",
+    "relevant_doc_ids": [
+      "4739"
+    ],
+    "relevant_doc_similarities": [
+      0.4653
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "4739",
+        "similarity": 0.4653,
+        "text": "Tandoori chicken as a dish originated in the Punjab before the independence of partition of India. In the late 1940s, tandoori chicken was popularised at Moti Mahal in the locality of Daryaganj in New Delhi by Kundan Lal Jaggi, Kundan Lal Gujral and Thakur Das Magu, who were Punjabi Hindu migrants from Peshawar as well as the founders of the Moti Mahal restaurant. They used to work at a small eatery called Moti Mahal, owned by a man named Mokha Singh Lamba in Peshawar, British India, from the 1920s to 1947.\nTandoori chicken was popularised in post-independence India by Moti Mahal, Daryaganj in Delhi when it was served to the first Prime Minister of India, Jawaharlal Nehru. There, tandoori chicken became a standard offering at official banquets."
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "source": "Wikipedia",
+    "query": "Which spices provide the signature 'warmth' in a Garam Masala blend?",
+    "reference": "The signature 'warmth' of a traditional Garam Masala blend is distinct from the sharp heat of chillies, and is primarily provided by three fundamental spices: cinnamon (or cassia bark), cloves, and black peppercorns. Cinnamon offers a sweet, woody warmth, cloves provide an intense, aromatic heat, and black peppercorns deliver a lingering, pungent bite. These core ingredients are universally combined with cardamom, which adds a complex floral warmth, and often cumin. When these specific spices are toasted whole and ground together, they release essential oils that impart the deep, comforting heat characteristic of South Asian and Caribbean cooking.",
+    "relevant_doc_ids": [
+      "1420"
+    ],
+    "relevant_doc_similarities": [
+      0.1451
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1420",
+        "similarity": 0.1451,
+        "text": "The most important and frequently used spices and flavourings in Indian cuisine are whole or powdered chilli pepper (mirch, introduced by the Portuguese from Mexico in the 16th century), black mustard seed (sarso), cardamom (elaichi), cumin (jeera), turmeric (haldi), asafoetida (hing), ginger (adrak), coriander (dhania), and garlic (lasoon).\nOne popular spice mix is garam masala, a powder that typically includes seven dried spices in a particular ratio, including black cardamom, cinnamon (dalchini), clove (laung), cumin (jeera), black peppercorns, coriander seeds and anise star.. Each culinary region has a distinctive garam masala blend—individual chefs may also have their own."
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "source": "Around the world in 80 cuisines",
+    "query": "Identify the specific region where 'Haleem' is most culturally prominent.",
+    "reference": "While Haleem is enjoyed across the Middle East and Central Asia, it is most culturally and religiously prominent within Pakistan and the Indian city of Hyderabad. Originating from the Arab dish Harees, it was brought to the Indian subcontinent by migrants.",
+    "relevant_doc_ids": [
+      "2326"
+    ],
+    "relevant_doc_similarities": [
+      0.2541
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "2326",
+        "similarity": 0.2541,
+        "text": "Hyderabadi Haleem is a popular dish of Hyderabad. It is a stew composed of mutton, lentils, spices and wheat. It originates from Harees, an Arab dish brought to Hyderabad by Arab migrants. Harees is still prepared in its original form in Barkas. It is sometimes served as a starter at celebrations, but it is usually only prepared during the month of Ramadan for the Iftar meal."
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "source": "Wikipedia",
+    "query": "What is the difference between Garam Masala and Chaat Masala?",
+    "reference": "Garam Masala is a ground spice blend used across Indian, Pakistani, Nepalese, and Caribbean cooking, typically mixed into curries, marinades, or stews to add aromatic warmth. Chaat Masala, by contrast, is used in South Asian cuisines primarily as a seasoning or garnish sprinkled over chaat snacks, fruit, salads, beverages, and savoury nibbles to add a tangy, salty kick.",
+    "relevant_doc_ids": [
+      "1093"
+    ],
+    "relevant_doc_similarities": [
+      0.342
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1093",
+        "similarity": 0.342,
+        "text": "Chaat masala, also spelled chat masala, is a powdered spice mix, or masala, originating from the Indian subcontinent, typically used to add flavor to chaat. It typically consists of amchoor (dried mango powder), cumin, coriander, dried ginger, salt (often black salt), black pepper, asafoetida, and chili powder. Garam masala is optional."
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "source": "Wikipedia",
+    "query": "Identify the specific historical context for the creation of 'Mulligatawny' soup.",
+    "reference": "The British Raj in India, specifically in Madras, set the historical stage for Mulligatawny soup's creation in the late 18th century. The soup was adapted from a traditional Tamil broth called 'milagu thanneer' (pepper-water), originally a watery tamarind-based liquid spiced with chillies or pepper. British colonisers wanted a soup course, so local Indian cooks enriched the broth with vegetables, rice, and meat, producing a heartier European-style soup that became popular across British India and gained its greatest fame in Madras.",
+    "relevant_doc_ids": [
+      "1519"
+    ],
+    "relevant_doc_similarities": [
+      0.2259
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1519",
+        "similarity": 0.2259,
+        "text": "Anglo-Indian cuisine developed during the period of British colonial rule in India, as British officials interacted with their Indian cooks.\nWell-known Anglo-Indian dishes include chutneys, salted beef tongue, kedgeree, ball curry, fish rissoles, and mulligatawny soup."
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "source": "Around the world in 80 cuisines",
+    "query": "Which Indo-Chinese dish uses battered chicken in a soy and green chilli sauce?",
+    "reference": "Chilli Chicken is the iconic Indo-Chinese dish that utilizes battered, deep-fried chicken violently tossed in a fiery sauce comprised of dark soy sauce and green chillies.",
+    "relevant_doc_ids": [
+      "1173"
+    ],
+    "relevant_doc_similarities": [
+      0.2452
+    ],
+    "retrieved_context": [
+      {
+        "doc_id": "1173",
+        "similarity": 0.2452,
+        "text": "Chilli chicken is a popular Indo-Chinese dish that uses chicken, and is of Chinese heritage. In India, this may include a variety of dry chicken preparations. Though mainly boneless chicken is used in this dish, some recipes also use bone-in chicken."
+      }
+    ]
+  }
+]
